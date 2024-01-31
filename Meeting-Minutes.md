@@ -4,8 +4,9 @@
 
 # Meeting #2
 ### Jan 30th 2024
-* Discussed styling, GitHub Labels, Documentation, Jira task assignments, and...
+* Discussed styling, GitHub Labels, Documentation, and Jira task assignments.
 
 # Meeting #1
 ### Jan 29th 2024
 * Start of Sprint 1
+* Filled Jira Backlog
