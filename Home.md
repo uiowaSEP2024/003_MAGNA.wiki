@@ -51,15 +51,3 @@ The requests page (`requests.html`) displays a list of user requests with a stat
 ## Styling Guide
 
 Styling is consistent across all pages, utilizing a red, black, and white/gray color scheme. We use CSS Grid for layout and flexbox for navigation styling. Each page must maintain visual consistency with the home page design.
-
-## Navigation
-
-The navigation bar is consistent across all pages and includes links to the Home page and other main sections of the application. Ensure links are correctly set up with Django's URL dispatcher.
-
-## Troubleshooting
-
-Common issues, such as 404 errors when linking pages, are usually due to incorrect URL patterns in `urls.py`. Make sure that named routes correspond to the `href` attributes in your HTML templates.
-
-## Contributing
-
-We welcome contributions to the MAGNA Django Project. Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting a pull request.
