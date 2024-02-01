@@ -4,7 +4,6 @@ Welcome to the MAGNA Django Project Wiki. This repository documents the web appl
 
 ## Table of Contents
 
-- [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [Page Descriptions](#page-descriptions)
   - [Login Page](#login-page)
