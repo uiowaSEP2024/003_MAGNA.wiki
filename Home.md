@@ -11,9 +11,6 @@ Welcome to the MAGNA Django Project Wiki. This repository documents the web appl
   - [Home Page](#home-page)
   - [Requests Page](#requests-page)
 - [Styling Guide](#styling-guide)
-- [Navigation](#navigation)
-- [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
 
 ## Project Structure
 
