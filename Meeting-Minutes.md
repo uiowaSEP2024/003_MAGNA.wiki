@@ -10,8 +10,10 @@
 > * Create forms in the app
 > * Manage / Edit workflows on backend
 > * Liked training
+> * QR Code Links
 > * Max 5 people off per shift
 > * Web Browser
+> * Willing to send RFID reader and card
 
 # Meeting #3
 ## Charlie, Trey, Chase
