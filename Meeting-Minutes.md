@@ -1,12 +1,16 @@
-# Meeting #3
+# Meeting #4
 ## Charlie, Trey, Chase, Spencer
 ### Feb 1st 2024
 * Client Meeting
+* Went over figma's
+* Addressed questions we had for the client
+* Discussed future goals
 
 # Meeting #3
 ## Charlie, Trey, Chase
 ### Jan 31st 2024
 * Standing Meeting
+* Talked about getting up GitHub Issues, GitHub Actions, and the README.md
 
 # Meeting #2
 ## Charlie, Trey, Chase, Spencer
@@ -19,6 +23,7 @@
 * Start of Sprint 1
 * Filled Jira Backlog
 
+-------------------------
 # Meeting Template
 ## Who was there
 ### Date
