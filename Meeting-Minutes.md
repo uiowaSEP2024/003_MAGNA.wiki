@@ -5,6 +5,13 @@
 * Went over figma's
 * Addressed questions we had for the client
 * Discussed future goals
+* Client will send us forms and roles
+* Features
+> * Create forms in the app
+> * Manage / Edit workflows on backend
+> * Liked training
+> * Max 5 people off per shift
+> * Web Browser
 
 # Meeting #3
 ## Charlie, Trey, Chase
