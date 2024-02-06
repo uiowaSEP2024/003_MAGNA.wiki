@@ -3,8 +3,9 @@
 ### Pre-Commit Pipeline
 * Black
 * Flake8
-* MyPy
 * isort
+* generic hooks
+* bandit
 * interrogate
 
 ### Coding Guidelines
