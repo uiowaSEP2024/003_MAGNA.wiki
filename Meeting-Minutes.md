@@ -1,3 +1,14 @@
+# Meeting #3
+## Trey, Chase, Spencer 
+### Feb 2 2024
+* Move to github confirmed
+* Talked over previous email received from MAGNA
+> * Database flexible, not going off their old model
+> * Forms that were sent (Work Order, Job Postings, Vacation Request, Travel request)
+* Looked at forms from other groups to possibly integrate into our project.
+* Starting with travel authorization form for sprint 1.
+* Looked over pull requests
+
 # Meeting #4
 ## Charlie, Trey, Chase, Spencer
 ### Feb 1st 2024
