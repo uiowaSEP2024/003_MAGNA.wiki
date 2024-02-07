@@ -37,6 +37,8 @@ git clone https://github.com/uiowaSEP2024/003_MAGNA.git
 ```
 
 Set up project
+* Ensure python is installed *
+* Ensure poetry is installed *
 ``` terminal
 cd project_directory
 poetry install
