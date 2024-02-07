@@ -1,6 +1,13 @@
+# Meeting #4
+## Trey and Charlie
+### Feb 7 2024
+* Worked on the GitHub Issues and Projects
+* Filled Backlog
+* Tested the Pre-Commit Hooks
+
 # Meeting #3
 ## Trey, Chase, Spencer 
-### Feb 2 2024
+### Feb 5 2024
 * Move to github confirmed
 * Talked over previous email received from MAGNA
 > * Database flexible, not going off their old model
