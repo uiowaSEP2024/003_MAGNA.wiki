@@ -30,6 +30,24 @@ magna/
 - `static/`: Contains CSS, JS, and other static files.
 - `templates/`: Contains HTML files for the web pages.
 
+## Start Up
+Clone the project
+```
+git clone https://github.com/uiowaSEP2024/003_MAGNA.git
+```
+
+Set up project
+``` terminal
+cd project_directory
+poetry install
+python manage.py migrate
+```
+
+Run Django server
+``` terminal
+poetry run python manage.py runserver
+```
+
 ## Page Descriptions
 
 ### Login Page
