@@ -1,3 +1,10 @@
+# Meeting #5
+## Charlie, Trey, Spencer, Chase
+### Feb 8 2024
+* Planned the database
+* Deployed to Heroku
+* Reviewed PRs
+
 # Meeting #4
 ## Trey and Charlie
 ### Feb 7 2024
