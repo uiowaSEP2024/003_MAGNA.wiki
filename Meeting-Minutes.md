@@ -4,6 +4,21 @@
 * Planned the database
 * Deployed to Heroku
 * Reviewed PRs
+* Database
+> * Users
+> > * Role
+> > * Name
+> > * Pass
+> > * Clock #
+> > * Email
+> * PTO Forms
+> > * Start Date
+> > * Absence Type
+> > * Shift
+> > * End Date
+> > * Hours
+> > * Approving
+> > * User
 
 # Meeting #4
 ## Trey and Charlie
