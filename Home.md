@@ -58,6 +58,11 @@ How to set up a Docker Environment:
 - Open the terminal in the root directory of the project
 - Run the command "docker-compose build" to initialize the Docker environment
 - Run "docker-compose up" or "docker-compose up --build" to start the container
+``` terminal
+docker-compose build
+docker-compose up
+docker-compose up --build
+```
 - Open your browser and open https://localhost:8000 to see the application
 
 Notes:
