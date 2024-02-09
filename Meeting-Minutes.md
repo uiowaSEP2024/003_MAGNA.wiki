@@ -1,3 +1,12 @@
+# Meeting #6
+## Charlie, Trey, Spencer, Chase
+### Feb 9 2024
+* Deployed Sprint 1 MVP
+* Created new tag (sprint1)
+* Created new release
+* Worked on code coverage
+* Finished burn down chart
+
 # Meeting #5
 ## Charlie, Trey, Spencer, Chase
 ### Feb 8 2024
