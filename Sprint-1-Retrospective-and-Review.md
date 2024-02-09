@@ -5,7 +5,7 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 > * Starter Login Page
 > * Starter Home Page
 > * New/Current Requests Page
-2. 
+2. Setting up a good system and foundation 
 
 ### What went well
 1. New Learning
@@ -13,10 +13,12 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 > * Django
 > * Pre-Commit
 2. Client Meetings
+3. Very few and minor merge conflicts
 
 ### What went wrong
 1. Jira
 2. Heroku Database
+3. MyPy
 
 ### What do we need to change
 1. Better backlog
