@@ -5,20 +5,22 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 > * Starter Login Page
 > * Starter Home Page
 > * New/Current Requests Page
-2. Lot of learning
-3.  
 
 ### What went well
-1. Templates
-2. GitHub Actions
-3. Pre-Commit Hooks
+1. New Learning
+> * GitHub Issues, Actions, and Projects
+> * Django
+> * Pre-Commit
+> * 
+2. Client Meetings
 
 ### What went wrong
-1. Heroku Database
+1. Jira
+2. Heroku Database
 
 ### What do we need to change
 1. Better backlog
-2. 
+2. Issue Assignments
 
 
 ### Burn Down Chart
