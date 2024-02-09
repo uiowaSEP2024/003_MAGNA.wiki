@@ -1,3 +1,15 @@
+# New Meeting Minutes Template
+Meeting MM-DD-YYYY
+**Attendees**
+
+**Agenda**
+
+**Highlights**
+
+**Action Items**
+
+**Notes**
+
 # Meeting #6
 ## Charlie, Trey, Spencer, Chase
 ### Feb 9 2024
