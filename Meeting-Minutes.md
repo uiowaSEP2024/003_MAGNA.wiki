@@ -1,3 +1,23 @@
+Meeting 02-09-2024
+**Attendees**
+* Charles Wilmot
+* Trey Eckenrod
+* Spencer Blackwell
+* Chase Dittmer
+
+**Agenda**
+The primary focus of this meeting was to fill the backlog for Sprint 2 and to fix the meeting minutes format and template.
+
+**Highlights**
+* Filled backlog
+* Changed and fixed meeting minutes
+
+**Action Items**
+[ ] 
+
+**Notes**
+
+
 # New Meeting Minutes Template
 Meeting MM-DD-YYYY
 **Attendees**
