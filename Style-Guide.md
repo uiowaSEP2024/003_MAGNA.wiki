@@ -47,4 +47,30 @@ Repo: https://github.com/psf/black
     }
 ```
 * A space between keywords and parenthesis for: `if`, `else`, `while`, `switch`, `catch`, `function`
+
+### Commits
+ALL Commits must follow this template:
+
+```
+Prefix: Commit Stub
+Commit message
+```
+
+BUG: - Fix for runtime crash or incorrect result
+
+COMP: - Compiler error or warning fix
+
+DOC: - Documentation change 
+
+ENH: - Improvement on current functionality
+
+PERF: - Performance improvement
+
+STYLE: - No logic impact (indentation, comments)
+
+WIP: - Work In Progress not ready for merge
+
+RM: - Removing files/ dead code
+
+ADD: - Adding New functionality
      
