@@ -23,6 +23,7 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 ### What do we need to change
 1. Better backlog
 2. Issue Assignments
+3. Utilize teams more
 
 
 ### Burn Down Chart
