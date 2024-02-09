@@ -2,12 +2,12 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 
 ## Brief Review of Accomplishments
 
-### Deployed MVP Features
+1. **Deployed MVP Features**
 - **Starter Login Page:** Initial implementation of user authentication.
 - **Starter Home Page:** Basic layout and navigation.
 - **New/Current Requests Page:** Interface for viewing and managing requests.
 
-### Foundation and System Setup
+2. **Foundation and System Setup**
 - Established a solid system and foundation for further development.
 
 ## What Went Well
