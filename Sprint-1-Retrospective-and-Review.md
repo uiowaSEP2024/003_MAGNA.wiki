@@ -1,31 +1,50 @@
 Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 
-### Brief review of accomplishments
-1. Deployed MVP
-> * Starter Login Page
-> * Starter Home Page
-> * New/Current Requests Page
-2. Setting up a good system and foundation 
+## Brief Review of Accomplishments
 
-### What went well
-1. New Learning
-> * GitHub Issues, Actions, and Projects
-> * Django
-> * Pre-Commit
-2. Client Meetings
-3. Very few and minor merge conflicts
+### Deployed MVP Features
+- **Starter Login Page:** Initial implementation of user authentication.
+- **Starter Home Page:** Basic layout and navigation.
+- **New/Current Requests Page:** Interface for viewing and managing requests.
 
-### What went wrong
-1. Jira
-2. Heroku Database
-3. MyPy
+### Foundation and System Setup
+- Established a solid system and foundation for further development.
 
-### What do we need to change
-1. Better backlog
-2. Issue Assignments
-3. Utilize teams more
+## What Went Well
 
+1. **New Learning**
+   - Gained experience with **GitHub Issues, Actions, and Projects** for project management and CI/CD.
+   - Learned **Django**.
+   - Implemented **Pre-Commit** for code quality checks.
 
-### Burn Down Chart
+2. **Client Meetings**
+   - Conducted successful meetings with the client to ensure project alignment.
 
-<img width="688" alt="Screenshot 2024-02-09 at 10 16 36 AM" src="https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/c76f1211-611b-436c-ac8a-51eabdb34589">
+3. **Merge Conflicts**
+   - Encountered very few and minor merge conflicts.
+
+## What Went Wrong
+
+1. **Jira**
+   - Faced challenges with integrating and utilizing Jira effectively.
+
+2. **Heroku Database**
+   - Experienced issues with the Heroku database setup.
+
+3. **MyPy**
+   - Encountered difficulties with MyPy for static type checking.
+
+## What We Need to Change
+
+1. **Better Backlog Management**
+   - Need to improve backlog organization and prioritization.
+
+2. **Issue Assignments**
+   - Implement a clearer system for assigning issues to team members.
+
+3. **Utilize Teams More Effectively**
+   - Enhance collaboration by leveraging team strengths and divisions.
+
+## Burn Down Chart
+
+![Burn Down Chart](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/c76f1211-611b-436c-ac8a-51eabdb34589 "Burn Down Chart for Project Tracking")
