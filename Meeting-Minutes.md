@@ -13,10 +13,10 @@ The primary focus of this meeting was to fill the backlog for Sprint 2 and to fi
 * Changed and fixed meeting minutes
 
 **Action Items**
-[ ] 
+[] Database set up (Locally and Heroku) 
 
 **Notes**
-
+N/A
 
 # New Meeting Minutes Template
 Meeting MM-DD-YYYY
