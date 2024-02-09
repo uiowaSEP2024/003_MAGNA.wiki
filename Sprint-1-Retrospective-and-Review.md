@@ -1,4 +1,4 @@
-Heroku: https://magna-29c5536cf7f9.herokuapp.com/
+Heroku: 
 
 Brief review of accomplishments
 * Deployed MVP
