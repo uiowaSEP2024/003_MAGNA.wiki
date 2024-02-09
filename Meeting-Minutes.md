@@ -15,6 +15,7 @@ The primary focus of this meeting was to fill the backlog for Sprint 2 and to fi
 
 **Action Items**
 - [ ] Database set up (Locally and Heroku) 
+- [ ] Grab issues and begin Sprint 2 work
 
 **Notes**
 
