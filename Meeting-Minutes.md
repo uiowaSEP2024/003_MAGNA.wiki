@@ -1,3 +1,26 @@
+# Meeting 02-13-2024
+
+**Attendees**
+* Charles Wilmot
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to do community coding for automatic Heroku deployment, Email notifications, and GitHub action testing issues.
+
+**Highlights**
+* Email notification sending on CLI works
+* A yml for Heroku auto deployment on pushes to main is started/set up
+* Fixes to GitHub action testing
+
+**Action Items**
+- [ ] Test the email notification works locally
+- [ ] Test the email notification works on Heroku
+- [ ] Test the Heroku deployment works after a branch is pushed to main
+
+**Notes**
+
+N/A
+
 # Meeting 02-09-2024
 
 **Attendees**
