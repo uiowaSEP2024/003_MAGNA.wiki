@@ -1,3 +1,26 @@
+# Meeting 02-14-2024
+
+**Attendees**
+* Charles Wilmot
+* Trey Eckenrod
+* Chase Ditmer
+* Spencer Blackwell
+
+**Agenda**
+The primary focus of this meeting was to work on the Test Plan Presentation
+
+**Highlights**
+* Completed the Power Point
+* Practiced giving the presentation
+
+**Action Items**
+- [ ] Continue practicing for Friday
+- [ ] Make edits based on today's lecture
+
+**Notes**
+
+N/A
+
 # Meeting 02-13-2024
 
 **Attendees**
