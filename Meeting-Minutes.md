@@ -1,3 +1,25 @@
+# Meeting 02-15-2024
+
+**Attendees**
+* Charles Wilmot
+* Trey Eckenrod
+* Chase Ditmer
+* Spencer Blackwell
+* Clients
+
+**Agenda**
+The primary focus of this meeting was to. . .
+
+**Highlights**
+*
+
+**Action Items**
+- [ ]
+
+**Notes**
+
+N/A
+
 # Meeting 02-14-2024
 
 **Attendees**
