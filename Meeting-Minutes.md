@@ -8,13 +8,22 @@
 * Clients
 
 **Agenda**
-The primary focus of this meeting was to. . .
+The primary focus of this meeting was to present to the client.
 
 **Highlights**
-*
+* Great Direction
+* Login -> Different Views
+> * Kiosk, HR, Manager, and Admin
+* On Track
+> * Too Early
+> * More Ahead than expected
+* SPECIFIC PERMISSIONS
+* Questions about enterprise
+* Farther Ahead
+* "Nailed Concept"
 
 **Action Items**
-- [ ]
+- [ ] Prepare for next client meeting
 
 **Notes**
 
