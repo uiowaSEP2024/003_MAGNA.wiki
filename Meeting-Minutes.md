@@ -1,3 +1,25 @@
+# Meeting 02-21-2024
+
+**Attendees**
+* Charles Wilmot
+* Trey Eckenrod
+* Chase Ditmer
+* Spencer Blackwell
+
+**Agenda**
+The primary focus of this meeting was to discuss testing (Selenium, Codium(PyTest / Unittest), and Jest)
+
+**Highlights**
+* Starting the setup for Selenium
+* Got Codium and CoPilot set up in IDEs
+
+**Action Items**
+- [ ] Figure out why PyTest doesn't work
+- [ ] Set up Selenium and Jest
+
+**Notes**
+N/A
+
 # Meeting 02-15-2024
 
 **Attendees**
