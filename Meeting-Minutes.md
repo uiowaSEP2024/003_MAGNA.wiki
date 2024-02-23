@@ -17,7 +17,7 @@ The primary focus of this meeting was to look more into testing, end of sprint 2
 **Action Items**
 - [ ] Pick up issues
 - [ ] Touch up GitHub Wiki Pages
-- [ ] Fix Heroku Autodeployment
+- [ ] Fix Heroku Auto Deployment
 
 **Notes**
 N/A
