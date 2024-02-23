@@ -10,10 +10,13 @@
 The primary focus of this meeting was to look more into testing, end of sprint 2 deployment, GitHub wiki pages updates, fill backlog for sprint 3, and do some community programming. 
 
 **Highlights**
-* 
+* Deployed Sprint 2 Release of main to Heroku
+* Filled Backlog for Sprint 3
+* Reviewed and Merged PRs
 
 **Action Items**
-- [ ]
+- [ ] Pick up issues
+- [ ] Touch up GitHub Wiki Pages
 
 **Notes**
 N/A
