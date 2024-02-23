@@ -18,6 +18,12 @@ The primary focus of this meeting was to look more into testing, end of sprint 2
 - [ ] Pick up issues
 - [ ] Touch up GitHub Wiki Pages
 - [ ] Fix Heroku Auto Deployment
+- [ ] Create Issues
+> - [ ] User Permissions (Employee/Kiosk, Manager, HR, and Admin)
+> - [ ] Workflows (Edit, View, and Delete)
+> - [ ] Email Notification on submission
+> - [ ] UI/UX
+> - [ ] Implement New Forms
 
 **Notes**
 N/A
