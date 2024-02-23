@@ -1,3 +1,23 @@
+# Meeting 02-23-2024
+
+**Attendees**
+* Charles Wilmot
+* Trey Eckenrod
+* Chase Ditmer
+* Spencer Blackwell
+
+**Agenda**
+The primary focus of this meeting was to look more into testing, end of sprint 2 deployment, GitHub wiki pages updates, fill backlog for sprint 3, and do some community programming. 
+
+**Highlights**
+* 
+
+**Action Items**
+- [ ]
+
+**Notes**
+N/A
+
 # Meeting 02-21-2024
 
 **Attendees**
