@@ -3,7 +3,7 @@ Heroku:
 ## Brief Review of Accomplishments
 
 > * Logging In
-> * View Requests on Calendar
+> * Calendar Feature
 > * More BDD Testing
 > * Uniitest -> PyTest
 > * CLI Email Notifications
