@@ -47,4 +47,4 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 
 ## Burn Down Chart
 
-![Burn Down Chart](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/c76f1211-611b-436c-ac8a-51eabdb34589 "Burn Down Chart for Project Tracking")
+![Screenshot 2024-02-25 at 7 16 48 PM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/394cf29e-5de4-4c03-ab1b-c6f5c1b61a51)
