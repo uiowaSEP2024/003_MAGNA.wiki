@@ -12,7 +12,6 @@ Heroku:
 
 > * Client Meetings
 > > * Continued to have successful meetings with the client
-> * Book Reports
 > * Merge Conflicts
 > > * Had very few and minor merge conflicts
 
