@@ -1,3 +1,22 @@
+# Meeting 02-26-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+
+**Agenda**
+The primary focus of this meeting was to prepare for the Sprint 1 Retrospective.
+
+**Highlights**
+* Trey was absent due to illness
+
+**Action Items**
+- [ ]
+
+**Notes**
+N/A
+
 # Meeting 02-23-2024
 
 **Attendees**
