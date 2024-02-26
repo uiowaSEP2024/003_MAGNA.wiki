@@ -7,6 +7,6 @@
 ## What We Need to Change
 
 ## Tasks Completed
-- [ ]
+- [ ] Task #1
 
 ## Burn Down Chart
