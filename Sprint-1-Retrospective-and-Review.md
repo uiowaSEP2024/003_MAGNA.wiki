@@ -30,6 +30,7 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 
 2. **Heroku Database**
    - Experienced issues with the Heroku database setup.
+   - Python dependency issues with GitHub Actions CD​.
 
 3. **MyPy**
    - Encountered difficulties with MyPy for static type checking.
