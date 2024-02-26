@@ -1,5 +1,3 @@
-Heroku: 
-
 ## Brief Review of Accomplishments
 
 > * Logging In
