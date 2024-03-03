@@ -41,8 +41,7 @@ Set up project
 * Ensure poetry is installed *
 ``` terminal
 cd project_directory
-poetry install
-python manage.py migrate
+python setup.py
 ```
 
 Run Django server
