@@ -10,7 +10,12 @@
 The primary focus of this meeting was to prepare for the SCM Presentation and to discuss the workflows feature of our app.
 
 **Highlights**
-*
+* Workflows
+> * Page for Admin
+> * Workflow is tied to a form
+> * Route a form takes / is sent to
+> * Add to database
+> > * Field in database of an array of ID's / emails
 
 **Action Items**
 - [ ]
