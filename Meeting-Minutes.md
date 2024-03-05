@@ -1,3 +1,20 @@
+# Meeting 03-05-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to prepare for the SCM Presentation and to discuss the workflows feature of our app.
+
+**Highlights**
+*
+
+**Action Items**
+- [ ]
+
 # Meeting 02-26-2024
 
 **Attendees**
