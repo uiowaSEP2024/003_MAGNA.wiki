@@ -30,7 +30,7 @@ The primary focus of this meeting was to prepare for the SCM Presentation and to
 > > * Field in database of an array of ID's / emails
 
 **Action Items**
-- [ ] Look over SCM Presentation Slides
+- [x] Look over SCM Presentation Slides
 - [ ] Charlie working on workflows
 - [ ] Trey working on Kiosk permissions
 - [ ] Chase job postings form
