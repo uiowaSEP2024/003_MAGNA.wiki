@@ -10,12 +10,6 @@
 
 The primary focus of this meeting was to deploy/release Sprint 3, to plan and prepare for Sprint 4, and to begin planning for the mid semester performance review.
 
-**Highlights**
-*
-
-**Action Items**
-- [ ] 
-
 # Meeting 03-05-2024
 
 **Attendees**
