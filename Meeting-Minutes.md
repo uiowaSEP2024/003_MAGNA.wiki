@@ -1,3 +1,19 @@
+# Meeting 03-19-2024
+
+**Attendees (Teams)**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to prepare for our Mid Semester Performance Review and plan work for Sprint 4
+
+**Highlights**
+* Worked on PowerPoint
+* Prepared for Presentation
+* Assigned Issues for Sprint 4
+
 # Meeting 03-18-2024
 
 **Attendees**
