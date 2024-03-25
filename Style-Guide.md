@@ -39,6 +39,11 @@ Repo: https://github.com/psf/black
 >* Hook: Interrogate
 >* Description: Runs the interrogate tool to check for missing docstrings in Python code. The specified arguments include verbosity, ignore init, and setting a failure threshold.
 
+To run all of these in pycharm:
+```
+poetry run pre-commit run --all-files
+```
+
 ### Coding Guidelines
 * Opening brackets go on same line as last statement
 ```
