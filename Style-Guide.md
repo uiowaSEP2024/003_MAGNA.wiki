@@ -75,6 +75,7 @@ RM: - Removing files/ dead code
 ADD: - Adding New functionality
      
 ### New HTML pages that use common header
+```html
 {% extends "base.html" %}
 
 {% block title %}***PAGE NAME*** - Magna{% endblock %}
@@ -84,3 +85,4 @@ ADD: - Adding New functionality
 {% block content %}
 ***PAGE CONTENT***
 {% endblock %}
+```
