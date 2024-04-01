@@ -1,5 +1,6 @@
 ## Brief Review of Accomplishments
 * Major UI/UX Improvements
+* Last form implemented: Travel Authorization
 * Continuous deployment
 * Increased cucumber tests and pytest tests
 
