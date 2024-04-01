@@ -1,6 +1,6 @@
 # Meeting 04-1-2024
 
-**Attendees **
+**Attendees**
 * Charles Wilmot
 * Chase Ditmer
 * Spencer Blackwell
