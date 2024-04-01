@@ -13,7 +13,9 @@
 * Waiting to push smaller PRs in
 
 ## Things that could be improved
-* A better way to show evidence of cucumber testing. Curt suggested that we make sure we have every possible user path tested. 
+* A better way to show evidence of cucumber testing. Curt suggested that we make sure we have every possible user path tested.
+
+* Changing the settings on PyTest and coverage 
 
 ## Burn Down Chart
 
