@@ -1,9 +1,10 @@
 ## Brief Review of Accomplishments
 Major UI/UX Improvements
-
+Continuous deployment
+Increased cucumber tests and pytest tests
 
 ## What Went Well
-
+Better logging of all bugs
 
 
 ## What Went Wrong
