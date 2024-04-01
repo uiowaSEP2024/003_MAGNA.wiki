@@ -8,10 +8,12 @@
 * We were having issues with our burn down charts and not getting good information from them so we added weekends to the charts (even though most weekends did not contain much work) and we started assigning points to bugs we logged
 * Much better logging and assigning of bug issues
 
-
 ## What Went Wrong
 * Slow start coming back from spring break
 * Waiting to push smaller PRs in
+
+## Things that could be improved
+* A better way to show evidence of cucumber testing. Curt suggested that we make sure we have every possible user path tested. 
 
 ## Burn Down Chart
 
@@ -37,7 +39,9 @@ _**Cucumber Tests: 2284/2423 steps passed**_
 ## Problems encountered and their solutions
 * Issue with continuous deployment to Heroku due to the pyproject.toml and poetry.lock not specifying a python version (i.e. "^3.7.11") when Heroku demanded a specific version of python (i.e. "3.8.1") for the push to not fail. The work around was to create a script that once pushed to main (and the continuous integration runs and passes) it will create a new temporary branch, change the python version, run the poetry lock, deploy to Heroku, and then delete itself.
 
-* Small issue with a missing table on the Heroku deployment (django_sessions) which was do to incorrect migrations on the Heroku environment. The solution was to delete the temporary data on the deployment and rerun the migrations.   
+* Small issue with a missing table on the Heroku deployment (django_sessions) which was do to incorrect migrations on the Heroku environment. The solution was to delete the temporary data on the deployment and rerun the migrations.
+
+* We as a group did not have access to work over spring break and had a very slow start the first week back. Our solution was to sit down at the start of the next week and work together and get back on track.   
 
 ## Sprint 5 Goals
 * Ensure every path of the UX is fleshed out and fully tested
