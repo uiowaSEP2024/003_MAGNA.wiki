@@ -30,9 +30,9 @@ _**Points Added: 5**_
 
 _**Points Leftover: 17**_
 
-_**PyTest Coverage:**_
+_**PyTest Coverage: 86%**_
 
-_**Cucumber Test Coverage:**_
+_**Cucumber Tests: 2284/2423 steps passed**_
 
 
 ## MVP Summary
