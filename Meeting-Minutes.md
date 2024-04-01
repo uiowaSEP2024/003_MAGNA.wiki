@@ -1,3 +1,73 @@
+# Meeting 04-1-2024
+
+**Attendees **
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was to prepare for the Sprint 4 retrospective
+
+**Highlights**
+We went over the sprint, created a powerpoint, created a wiki, and prepared for the presentation
+
+# Meeting 03-29-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to prepare for the testing process with TA 
+
+**Highlights**
+We created an extensive powerpoint and prepared to present to the TA
+
+# Meeting 03-27-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to push some PRs through and start the testing process
+
+**Highlights**
+We got features through to main and on Heroku and begin looking at our testing process
+
+# Meeting 03-25-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to catch up from last week and spring break.
+
+**Highlights**
+We did a lot of community coding, pair programming, and independent work to complete a good amount of issues to keep us on relative track for the sprint. 
+
+# Meeting 03-22-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary focus of this meeting was to prepare for the mid semester performance review.
+
+**Highlights**
+We created an extensive powerpoint and prepared to give a presentation of our mid semester review to the company
+
 # Meeting 03-19-2024
 
 **Attendees (Teams)**
