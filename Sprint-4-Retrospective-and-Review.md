@@ -6,16 +6,18 @@
 
 ## What Went Well
 * We were having issues with our burn down charts and not getting good information from them so we added weekends to the charts (even though most weekends did not contain much work) and we started assigning points to bugs we logged
+
 * Much better logging and assigning of bug issues
 
 ## What Went Wrong
 * Slow start coming back from spring break
+
 * Waiting to push smaller PRs in
 
 ## Things that could be improved
 * A better way to show evidence of cucumber testing. Curt suggested that we make sure we have every possible user path tested.
 
-* Changing the settings on PyTest and coverage 
+* Changing the settings on PyTest and coverage to ensure we are testing everything and filling all holes in coverage
 
 ## Burn Down Chart
 
