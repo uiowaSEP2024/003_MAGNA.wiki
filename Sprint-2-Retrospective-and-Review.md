@@ -3,11 +3,16 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 
 ## Brief Review of Accomplishments
 
-> * Logging In
-> * Calendar Feature
-> * More BDD Testing
-> * Uniitest -> PyTest
-> * CLI Email Notifications
+1. **Logging In**
+   - A rough login page for kiosks to log in
+2. **Calendar Feature**
+   - A calendar for a manager/HR/admin to view who is taking off certain days and who wants to take certain days off
+3. **More BDD Testing**
+   - A lot more cucumber testing 
+4. **Unittest -> PyTest**
+   - Made the switch from Unittest to PyTest to best utilize the AI assistance like codium to help fill in code coverage gaps
+5. **CLI Email Notifications**
+   - Set up the API for emails to be sent using the command line
 
 ## What Went Well
 
