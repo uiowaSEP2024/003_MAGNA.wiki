@@ -11,6 +11,7 @@
 
 ## What Went Wrong
 * Slow start coming back from spring break
+* Waiting to push smaller PRs in
 
 ## Burn Down Chart
 
