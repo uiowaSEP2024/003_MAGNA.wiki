@@ -17,12 +17,13 @@ Better logging of all bugs
 
 ## Burn Down Chart
 
-<img width="1011" alt="Screenshot 2024-03-29 at 10 54 29 AM" src="https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/73bceabc-1ef7-41a5-94f4-7a7037f4ef6a">
+<img width="544" alt="Screenshot 2024-03-31 at 9 31 04 PM" src="https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/299b41e8-d643-4dd5-aa4e-66eb950f3bbf">
 
 ## Metrics
 Points Planned: 48 
 Points Completed: 36
-Points Leftover: 12
+Points Added: 5
+Points Leftover: 17
 PyTest Coverage:
 Cucumber Test Coverage:
 
