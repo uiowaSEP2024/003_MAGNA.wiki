@@ -1,3 +1,109 @@
+# Meeting 04-9-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was to take the feedback from the progress review and demo and plan the following few weeks.
+
+**Highlights**
+All forms broke into sections with basic format:
+______________________________________________
+                                   --- Top Bar ---
+                                      Tabs if any
+ Form Name
+[-------------------                                                  ]                    <----- Loading bar
+     Section Name
+              Section Fields
+               ~~~~~~~~~~~~~~~~~~~~
+               ~~~~~~~~~~~~~~~~~~~~
+               ~~~~~~~~~~~~~~~~~~~~
+               ~~~~~~~~~~~~~~~~~~~~
+(Previous)                                                      (Next)
+______________________________________________
+
+
+Absence Request Sections:
+     Info:
+          - Clock Number
+          - Name
+          - Email
+     Request:
+          - Shift Number
+          - Start Date
+          - End Date
+          - Hours Gone
+          - Type of Absence
+      Advisor:
+          - Manager Select
+          - Big Submit Button
+ 
+Work Order Sections:
+     Info:
+          - Name
+          - Email
+          - Department
+          - Shift
+     Problem:
+          - Machine Affected
+          - 4 check boxes
+          - Type of work
+          - Operation Affected
+     Describe:
+          - Text Box
+     Root Cause:
+          - Text Box
+     Work Requested:
+          - Text Box
+     Request:
+          - Requested completion date
+          - Big Submit Button
+ 
+Travel Auth Sections:
+     Info:
+          - Clock Number
+          - Name
+          - Email
+          - Department
+     Request:
+          - Destination
+          - Departure
+          - Return
+          - Nights of Lodging
+          - Type of Travel
+     Advisor:
+          - Manager Select
+          - Signature
+          - Big Submit Button
+
+**Action Items**
+UI Overhaul ^^^
+Finish Workflows (Viewing, editing, creating, deleting)
+Admin dashboard for workflows (card only shown if admin)
+Manager dashboard for requests (card only shown if manager)
+show all requests
+can separate by form with tabs
+Employee dashboard (Only show if kiosk)
+show all requests from user after they type in clock number
+can separate by form with tabs
+Animations between each step of the form
+Lots of Javascript
+Email notification on acceptance and denial of form
+
+# Meeting 04-8-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was to finish the demo video and prepare for the progress review and demo
+
 # Meeting 04-1-2024
 
 **Attendees**
