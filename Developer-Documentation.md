@@ -43,5 +43,34 @@ A place where the documentation for the login app will eventually live
 ## Management App
 A place where the documentation for the management app will eventually live
 
-## Workflows App
-A place where the documentation for the workflows app will eventually live
+# Workflows App
+## Models
+### Workflow
+The workflow model is a model meant to represent the workflow of a specific form. This model consists of two fields:
+* steps (A JSONField, decoded into a list.) - represents the steps for a form to take after submission
+* form_name (A charfield) - the name of the form the workflow is supposed to apply to
+
+## Views
+### Index
+The index view is a temporary view, meant to just create the new page and act as a placeholder until the UI design has been more fleshed out. 
+This view also redirects the user if they are a kiosk user.
+Inputs: request - same as all forms, the type of request
+Outputs: Returns either the html page, or if the user is a kiosk, the home page.
+
+### modify_workflows
+The modify workflows view is a temporary view, meant to get a basic version of the list modification working. 
+This view is currently broken. It is supposed to serve the user the modifyWorkflows form, however this currently does not work.
+Inputs: request - same as all forms, the type of request
+Outputs: A redirect when the form is submitted.
+
+## Forms
+### modifyWorkflows (form)
+This is a form that is meant to take a specific index of the list, and replace the item at the index (mostly handled in the view)
+The reason for the limit on index is so that as items are added and removed, a new iteration of the form can be displayed, with the index automatically set.
+This form consists of two fields:
+* new_item (a choice field) - The item that should be loaded in to that index
+* replace_index (an integer field) - the index of the list that should be replaced.
+
+## Tests
+### test_workflow_creation_with_valid_data
+This test is meant to test that a workflow can be created with valid data. This test is passing.
