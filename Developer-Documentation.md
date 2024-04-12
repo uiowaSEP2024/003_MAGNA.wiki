@@ -30,3 +30,18 @@ urlpatterns = [
 ```bash
 poetry run python makemigrations
 ```
+
+## Forms App
+A place where the documentation for the forms app will eventually live
+
+## Home App
+A place where the documentation for the home app will eventually live
+
+## Login App
+A place where the documentation for the login app will eventually live
+
+## Management App
+A place where the documentation for the management app will eventually live
+
+## Workflows App
+A place where the documentation for the workflows app will eventually live
