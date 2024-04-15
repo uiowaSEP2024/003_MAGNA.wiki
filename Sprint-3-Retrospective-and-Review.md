@@ -17,7 +17,8 @@
 The experiences from Sprint 3 highlighted the need for more effective time management and the importance of continuous improvement in our testing strategies. 
 
 ## Burn Down Chart
-<img width="633" alt="Screenshot 2024-03-08 at 8 52 32 AM" src="https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/814f2498-b454-452d-a1d9-37c1f7a7e8ba">
+![Screenshot 2024-04-15 at 9 27 02 AM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/6741a4de-35c7-4a5f-bd62-60ce1b596563)
+
 
 ## Sprint 4 Goals
 - **Comprehensive UX Testing**: Building on our enhanced testing framework, we aim to dedicate resources to ensure thorough testing of every user interaction path, an evolution of our focus on testing improvements.
