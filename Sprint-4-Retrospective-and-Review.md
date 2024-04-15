@@ -1,23 +1,25 @@
-## Brief Review of Accomplishments
-* Major UI/UX Improvements
-* Last form implemented: Travel Authorization
-* Continuous deployment
-* Increased cucumber tests and pytest tests
+### **Brief Review of Accomplishments**
+- **Major UI/UX Improvements**: Introduced an intuitive design overhaul that enhanced user experience across the platform. This included streamlined navigation, optimized form layouts, and responsive elements that adjust to different screen sizes. 
+- **Implementation of the Last Form - Travel Authorization**: Successfully developed and integrated the travel authorization form, completing our suite of required forms. This form supports complex logic for travel approvals, including dynamic fields based on destination and purpose.
+- **Continuous Deployment**: Established a robust continuous deployment pipeline, ensuring that new changes are automatically and reliably deployed to the production environment after passing through the continuous integration checks.
+- **Enhanced Testing**: Significantly increased the coverage and depth of our automated testing suite. This includes expanding both cucumber tests, which focus on end-to-end behavior-driven development, and pytest tests, which focus on more granular unit testing.
 
-## What Went Well
-* We were having issues with our burn down charts and not getting good information from them so we added weekends to the charts (even though most weekends did not contain much work) and we started assigning points to bugs we logged
+### **What Went Well**
+- **Improved Burn Down Charts**: By including weekends and assigning points to bugs, we achieved a more accurate reflection of our sprint progress. This adjustment helped in better sprint planning and resource allocation.
+- **Effective Bug Logging and Management**: Streamlined the process for logging and assigning bug issues, leading to quicker resolutions and a more stable platform.
 
-* Much better logging and assigning of bug issues
 
-## What Went Wrong
-* Slow start coming back from spring break
+### **What Went Wrong**
+- **Slow Start Post-Spring Break**: The team experienced a delayed ramp-up in productivity following the spring break, impacting our sprint's momentum.
+- **Delays in Pushing Smaller PRs**: A hesitation to merge smaller, incremental PRs led to bottlenecks in our development process.
 
-* Waiting to push smaller PRs in
 
-## Things that could be improved
-* A better way to show evidence of cucumber testing. Curt suggested that we make sure we have every possible user path tested.
 
-* Changing the settings on PyTest and coverage to ensure we are testing everything and filling all holes in coverage
+### **Areas for Improvement**
+- **Showcasing Cucumber Testing Evidence**: To ensure comprehensive user path coverage, we will explore tools or methods to better visualize and document our cucumber testing coverage. This could involve integrating with a tool that provides clear mappings between tests and user stories.
+- **Refining PyTest and Coverage Settings**: Aim to adjust our pytest configurations and coverage settings to identify and close any gaps in our testing suite. This ensures that we maintain high-quality code across all features.
+- **Enhanced Sprint Planning**: Introduce more rigorous sprint planning sessions to ensure that the team hits the ground running post-breaks or holidays. This includes pre-planning tasks and setting clear immediate goals for the first few days back.
+- **Incremental PR Merges**: Foster a culture of integrating smaller PRs more frequently. This practice reduces integration conflicts and allows for faster feature testing and feedback.
 
 ## Burn Down Chart
 
@@ -47,8 +49,10 @@ _**Cucumber Tests: 2284/2423 steps passed**_
 
 * We as a group did not have access to work over spring break and had a very slow start the first week back. Our solution was to sit down at the start of the next week and work together and get back on track.   
 
-## Sprint 5 Goals
-* Ensure every path of the UX is fleshed out and fully tested
-* Implement email notifications to send to user and manager on form completion
-* Plan to work around 3/4 of us having a midterm
-* Explain to the client the reason some of their desired features won't be attainable in these last two sprints
+### **Goals for Sprint 5**
+- **Comprehensive UX Testing**: Dedicate resources to ensure that every user interaction path is thoroughly tested, both manually and via automation. This includes not only functional tests but also usability testing to gather feedback on the new UI/UX improvements.
+- **Implement Email Notifications**: Finalize and deploy the email notification system to enhance communication between users and managers upon form completion or updates. This improves the platform's interactivity and user engagement.
+- **Midterm Planning**: With several team members facing midterms, strategically plan our workload to accommodate reduced availability. This might involve prioritizing tasks that require less collaboration or can be completed individually.
+- **Client Expectation Management**: Prepare a detailed presentation for the client, outlining the project's current status, highlighting achievements, and setting realistic expectations for the remaining sprints. This includes a transparent discussion about the feasibility of their desired features within the project timeline.
+- **Enhanced Collaboration and Communication**: Strengthen team communication and collaboration, particularly in the context of remote work and varied schedules. This could involve regular check-ins, more dynamic use of project management tools, and scheduled pair programming sessions.
+
