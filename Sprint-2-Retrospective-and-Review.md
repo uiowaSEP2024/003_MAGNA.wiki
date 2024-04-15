@@ -32,4 +32,4 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 > * Using GitHub Issues better
 
 ## Burn Down Chart
-![Screenshot 2024-02-23 at 12 05 27 PM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/c469727c-33a3-4023-824d-9bb6d805d3c0)
+![Screenshot 2024-04-15 at 9 26 27 AM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/60223143-d478-4539-9e95-2446b63140b3)
