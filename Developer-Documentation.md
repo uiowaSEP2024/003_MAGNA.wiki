@@ -1,5 +1,40 @@
 # Dev Doc
 
+## Current commands
+Several commands are implemented in order to seed the database to ease development. These are
+* seed_employees
+* seed_absence_request 
+* seed_workflows
+### seed_employees
+This command adds several different employees to the database, consisting of:
+* 5 Kiosks
+* 5 HR
+* 5 Managers
+* 1 Admin
+The usernames and passwords for every role (except admin) follows a simple pattern:
+Username: {role name}{1-5}
+Password: {role}pass{1-5}
+
+So, for example, the 4th kiosk login will be:
+username: kiosk4
+password: kioskpass4
+
+Admins follow a different pattern.
+The one admin has the following credentials:
+Username: admin
+Password: adminpass123
+
+### seed_absence_request 
+This command seeds several absence requests in order to test the approval for this form.
+
+### seed_workflows
+This command seeds, at least for right now, one workflow.
+The fields in the example are:
+steps = ["HR"]
+form_name = "Time_Off"
+
+This command is new, and subject to change.
+
 ## Creating a new form
 1. In forms/models: add a new class containing your desired information ([Django fields](https://docs.djangoproject.com/en/5.0/ref/models/fields/))
 2. Create an html for your new form page in forms/templates/page_name.html
