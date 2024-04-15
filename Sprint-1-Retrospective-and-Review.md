@@ -47,5 +47,4 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
    - Enhance collaboration by leveraging team strengths and divisions.
 
 ## Burn Down Chart
-
-![Screenshot 2024-02-25 at 7 16 48 PM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/394cf29e-5de4-4c03-ab1b-c6f5c1b61a51)
+![Screenshot 2024-04-15 at 9 25 13 AM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/0ef49bb7-793d-4d4a-a433-73af9e04f191)
