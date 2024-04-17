@@ -33,6 +33,28 @@ form_name = "Time_Off"\
 
 This command is new, and subject to change.
 
+## Commit messages
+During development, multiple commit prefixes were used to make parsing commits easier. These are:
+BUG: - Fix for runtime crash or incorrect result​\
+
+COMP: - Compiler error or warning fix​\
+
+DOC: - Documentation change​\
+
+ENH: - Improvement on current functionality​\
+
+PERF: - Performance improvement​\
+
+STYLE: - No logic impact (indentation, comments)​\
+
+WIP: - Work In Progress not ready for merge​\
+
+RM: - Removing files/ dead code​\
+
+ADD: - Adding New functionality​\
+
+These also must be paired with a detailed commit message. Simply saying "worked on html" most likely isn't enough. You should include what file was worked on, in relation to what feature. This will help other developers to see what you committed, and walk back any changes if needed during bug fixing.
+
 ## Creating a new form
 1. In forms/models: add a new class containing your desired information ([Django fields](https://docs.djangoproject.com/en/5.0/ref/models/fields/))
 2. Create an html for your new form page in forms/templates/page_name.html
