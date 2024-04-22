@@ -20,7 +20,7 @@ password: kioskpass4\
 Admins follow a different pattern.
 The one admin has the following credentials:\
 Username: admin\
-Password: adminpass123\
+Password: adminpass123
 
 ### seed_absence_request 
 This command seeds several absence requests in order to test the approval for this form.
@@ -29,7 +29,7 @@ This command seeds several absence requests in order to test the approval for th
 This command seeds, at least for right now, one workflow.
 The fields in the example are:\
 steps = ["HR"]\
-form_name = "Time_Off"\
+form_name = "Time_Off"
 
 This command is new, and subject to change.
 
