@@ -44,9 +44,9 @@ None
 The primary goal of this meeting was begin preparing for the performance review and continue working on the UI UX overhaul
 
 **Action Items**
-[ ] Finish UI UX
-[ ] Employee Onboarding
-[ ] Finish workflows
+- [ ] Finish UI UX
+- [ ] Employee Onboarding
+- [ ] Finish workflows
 
 **Notes**
 N/a
@@ -63,7 +63,7 @@ N/a
 The primary goal of this meeting was to community program on the UI and UX. We overhauled the HTML, CSS, and JS.
 
 **Action Items**
-[ ] Extend the work to other forms
+- [ ] Extend the work to other forms
 
 **Notes**
 We finished the absence request form
