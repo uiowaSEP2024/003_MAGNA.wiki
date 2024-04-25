@@ -24,14 +24,23 @@ The primary goal of this meeting was prepare final action items
 - [ ] Add Email Notifications for all submissions
 
 **Notes**
+
 Forms: Visible by All
+
 Current Request: Visible by Manager and HR
+
 Calendar: Visible by Manager and HR
+
 Create Job Postings: Visible by HR
+
 View Job Postings: Visible by All
+
 Manager Dashboard: Visible by Manager and HR
+
 Workflows: Visible by Admin
+
 Onboarding: Visible by HR
+
 
 # Meeting 04-24-2024
 
