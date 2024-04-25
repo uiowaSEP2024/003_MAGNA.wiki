@@ -21,6 +21,7 @@ The primary goal of this meeting was prepare final action items
 - [ ] Final Presentation
 - [ ] Job Post PDF Builder Additions
 - [ ] User Permissions
+- [ ] Add Email Notifications for all submissions
 
 **Notes**
 Forms: Visible by All
