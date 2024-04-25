@@ -1,3 +1,73 @@
+# Meeting 04-24-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was practice for our presentation in class
+
+**Action Items**
+None
+
+**Notes**
+None
+
+# Meeting 04-23-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was build our power point for the performance review
+
+**Action Items**
+None
+
+**Notes**
+None
+
+# Meeting 04-22-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was begin preparing for the performance review and continue working on the UI UX overhaul
+
+**Action Items**
+[ ] Finish UI UX
+[ ] Employee Onboarding
+[ ] Finish workflows
+
+**Notes**
+N/a
+
+# Meeting 04-15-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was to community program on the UI and UX. We overhauled the HTML, CSS, and JS.
+
+**Action Items**
+[ ] Extend the work to other forms
+
+**Notes**
+We finished the absence request form
+
 # Meeting 04-9-2024
 
 **Attendees**
