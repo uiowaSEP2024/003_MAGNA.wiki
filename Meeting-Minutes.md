@@ -7,7 +7,7 @@
 * Trey Eckenrod
 
 **Agenda**
-The primary goal of this meeting was prepare final action items
+The primary goal of this meeting was prepare final action items and discuss visibility permissions
 
 **Action Items**
 - [ ] Workflow Testing
