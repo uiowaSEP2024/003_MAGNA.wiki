@@ -1,3 +1,20 @@
+# Meeting 04-25-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was prepare final action items
+
+**Action Items**
+- [ ] 
+- [ ] 
+
+**Notes**
+
 # Meeting 04-24-2024
 
 **Attendees**
