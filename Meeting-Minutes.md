@@ -10,10 +10,27 @@
 The primary goal of this meeting was prepare final action items
 
 **Action Items**
-- [ ] 
-- [ ] 
+- [ ] Workflow Testing
+- [ ] Clean Up Onboarding
+- [ ] Test Onboarding
+- [ ] JavaScript Jest Testing
+- [ ] Travel Authorization UI/UX
+- [ ] User Documentation
+- [ ] Developer Documentation
+- [ ] Bugs
+- [ ] Final Presentation
+- [ ] Job Post PDF Builder Additions
+- [ ] User Permissions
 
 **Notes**
+Forms: Visible by All
+Current Request: Visible by Manager and HR
+Calendar: Visible by Manager and HR
+Create Job Postings: Visible by HR
+View Job Postings: Visible by All
+Manager Dashboard: Visible by Manager and HR
+Workflows: Visible by Admin
+Onboarding: Visible by HR
 
 # Meeting 04-24-2024
 
