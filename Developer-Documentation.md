@@ -38,10 +38,10 @@ Workflow 3 is prepared for the travel authorization form. The fields are defined
 steps = ['manager', 'hr']
 form_name = 'Travel Authorization'\
 
-If any changes to these default fields is desired, they can be edited by changing the corresponding value that has been used to set the fields.
+If any changes to these default fields is desired, they can be edited by changing the corresponding value that has been used to set the fields.\
 For absence request, the fields are:\
-steps_time_off: Which corresponds with the steps for absence request, in the form of a list of strings.
-form_name_time_off: Which corresponds with the form_name field, as a string.
+steps_time_off: Which corresponds with the steps for absence request, in the form of a list of strings.\
+form_name_time_off: Which corresponds with the form_name field, as a string.\
 For work order, the fields are:\
 steps_work_order: Which corresponds with the steps for the work order, in the form of a list of strings.\
 form_namme_work_order: Which corresponds to the name of the form, as a string.\
