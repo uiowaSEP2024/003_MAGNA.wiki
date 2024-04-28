@@ -10,7 +10,7 @@ This command adds several different employees to the database, consisting of:
 * 5 Kiosks
 * 5 HR
 * 5 Managers
-* 1 Admin
+* 1 Admin\
 The usernames and passwords for every role (except admin) follows a simple pattern:\
 Username: {role name}{1-5}\
 Password: {role}pass{1-5}\
@@ -26,10 +26,28 @@ Password: adminpass123
 This command seeds several absence requests in order to test the approval for this form.
 
 ### seed_workflows
-This command seeds, at least for right now, one workflow.
-The fields in the example are:\
-steps = ["HR"]\
-form_name = "Time_Off"
+This command seeds multiple workflows for each type of form, with predefined steps for testing.
+This involves 3 workflows, each corresponding to a type of form.
+Workflow 1 is prepared for the absence request form. The fields are defined as follows:\
+steps = ['manager', 'hr']\
+form_name = 'Absence Request'\
+Workflow 2 is prepared for the work order form. The fields are defined as follows:\
+steps = ['manager']\
+form_name = 'Work Order'\
+Workflow 3 is prepared for the travel authorization form. The fields are defined as follows:\
+steps = ['manager', 'hr']
+form_name = 'Travel Authorization'\
+
+If any changes to these default fields is desired, they can be edited by changing the corresponding value that has been used to set the fields.
+For absence request, the fields are:\
+steps_time_off: Which corresponds with the steps for absence request, in the form of a list of strings.
+form_name_time_off: Which corresponds with the form_name field, as a string.
+For work order, the fields are:\
+steps_work_order: Which corresponds with the steps for the work order, in the form of a list of strings.\
+form_namme_work_order: Which corresponds to the name of the form, as a string.\
+For travel authorization, the fields are:\
+steps_travel_auth: Which corresponds with the steps field for the travel authorization workflow, which is a list of strings.\
+form_name_travel_auth: Which corresponds to the name of the form, as a string.\
 
 This command is new, and subject to change.
 
