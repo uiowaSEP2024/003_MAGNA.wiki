@@ -1,3 +1,42 @@
+# Meeting 04-30-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was to continue working on finding bugs and fixing them. We also worked on cleaning up testing and discussing possible CSS changes.
+
+
+# Meeting 04-29-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was to prepare for our 5 min rehearsal demo. We read through the provided documentation and prepared a powerpoint presentation for class.
+
+
+# Meeting 04-28-2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+The primary goal of this meeting was go through the product and find all the bugs we can.
+
+**Action Items**
+We assigned each other issue's and bugs to work on before the next meeting.
+
+
 # Meeting 04-25-2024
 
 **Attendees**
