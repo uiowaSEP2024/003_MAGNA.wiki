@@ -1,55 +1,90 @@
 # Dev Doc
 
 ## Current commands
-Several commands are implemented in order to seed the database to ease development. These are
-* seed_employees
-* seed_absence_request 
-* seed_workflows
-### seed_employees
+Several commands are implemented in order to aid in setting up a solid development environment. They are as follows:
+
+### Setting Up Dependencies
+```bash
+poetry install
+```
+This command will look at the poetry.lock to find all decencies needed to install for the application. If there are any major changes made in the pyproject.toml file to the dependancies, it will prompt you to run an additional command, follow the instructions it gives in terminal to update your poetry.lock with the new values and rerun the above command.
+ 
+### Creating Migrations and Migrating the Database
+```bash
+poetry run python manage.py makemigrations
+```
+This command will look through your project and create any migrations needed for changes made in the models that will need to be translated into database changes.
+```bash
+poetry run python manage.py migrate
+```
+The migrations you have made will not be reflected in the database without running this command. The command will run all migration files and apply them to the database.
+### Running the Application Locally
+```bash
+poetry run python manage.py runserver
+```
+This command will allow to run the application on local in order to easily find bugs and check out UI changes. Email is not setup on local however. When running this command, you should see a blue link returned in terminal, click on this to go to the website running locally. If you do not see this, the instance should be running here (http://127.0.0.1:8000/). 
+
+### Flushing the Database
+```bash
+poetry run python manage.py flush
+```
+If for any reason you need to completely empty your database and start new, either with seeded values that can be inserted with the commands below or to be completely empty, this command can be used. It will ask for a permission to empty the database, to confirm this, type yes into the terminal when prompted. If you wish to not do this, you can type no to abort the action.
+
+### Seed Workflows for Forms 
+(003_MAGNA/workflows/management/commands/seed_workflows.py)
+```bash
+poetry run python manage.py seed_workflows
+```
+**This command in necessary for proper function of form submission.** On success you should see the following message in terminal: "Seeded the database with the example workflow". It will add in a basic workflow for each of the forms implemented. 
+* Absence Request: Manager -> HR
+* Work Order: Manager
+* Travel Authorization: Manager -> HR 
+
+If any changes are desired for the seeded workflows, steps can be changed in the seed file in the array of strings. In order to add a completely new form workflow in, 3 lines will needed to be added. For this example, new_workflow is the name of the new form and these lines can be added near similar lines corresponding to other forms:
+```python
+steps_new_workflow = ["manager", "hr"] # (Corresponds to the form being sent to a manager, and the the hr department)
+form_name_new_workflow = "New Workflow"
+Workflow.objects.create(steps=steps_new_workflow, form_name=form_name_new_workflow)
+```
+
+### Seed Employees
+(003_MAGNA/login/management/commands/seed_employees.py)
+```bash
+poetry run python manage.py seed_employees
+```
 This command adds several different employees to the database, consisting of:
-* 5 Kiosks
-* 5 HR
-* 5 Managers
-* 1 Admin\
-The usernames and passwords for every role (except admin) follows a simple pattern:\
-Username: {role name}{1-5}\
-Password: {role}pass{1-5}\
-So, for example, the 4th kiosk login will be:\
-username: kiosk4\
-password: kioskpass4\
-Admins follow a different pattern.
-The one admin has the following credentials:\
-Username: admin\
-Password: adminpass123
+* 25 Floor: Basic workers interacting with kiosk, not logged into system
+* 5 Kiosks: Logged in on floor kiosks, connect a form with where it was filled out.
+* 5 HR: Employees in Human Resources department
+* 5 Managers: Managers of floor employees
+* 1 Admin: A superuser that has extra permissions 
+
+The usernames and passwords for every role (except admin) follows a simple pattern:  
+> Username: {role name}{#}  
+> Password: {role name}pass{#} 
+ 
+So, for example, the 4th kiosk login will be:  
+> Username: kiosk4
+> Password: kioskpass4  
+
+The one admin has the following credentials:  
+> Username: admin  
+> Password: adminpass123  
+
+### Seed Absence Requests
+```bash
+poetry run python manage.py seed_absence_requests
+```
+### One command that does all
+```bash
+python setup.py
+```
+
 
 ### seed_absence_request 
 This command seeds several absence requests in order to test the approval for this form.
 
-### seed_workflows
-This command seeds multiple workflows for each type of form, with predefined steps for testing.
-This involves 3 workflows, each corresponding to a type of form.
-Workflow 1 is prepared for the absence request form. The fields are defined as follows:\
-steps = ['manager', 'hr']\
-form_name = 'Absence Request'\
-Workflow 2 is prepared for the work order form. The fields are defined as follows:\
-steps = ['manager']\
-form_name = 'Work Order'\
-Workflow 3 is prepared for the travel authorization form. The fields are defined as follows:\
-steps = ['manager', 'hr']
-form_name = 'Travel Authorization'\
 
-If any changes to these default fields is desired, they can be edited by changing the corresponding value that has been used to set the fields.\
-For absence request, the fields are:\
-steps_time_off: Which corresponds with the steps for absence request, in the form of a list of strings.\
-form_name_time_off: Which corresponds with the form_name field, as a string.\
-For work order, the fields are:\
-steps_work_order: Which corresponds with the steps for the work order, in the form of a list of strings.\
-form_namme_work_order: Which corresponds to the name of the form, as a string.\
-For travel authorization, the fields are:\
-steps_travel_auth: Which corresponds with the steps field for the travel authorization workflow, which is a list of strings.\
-form_name_travel_auth: Which corresponds to the name of the form, as a string.\
-
-This command is new, and subject to change.
 
 ## Commit messages
 During development, multiple commit prefixes were used to make parsing commits easier. These are:
