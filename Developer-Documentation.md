@@ -126,6 +126,7 @@ TEST: - Adding tests
 These also must be paired with a detailed commit message. Simply saying "worked on html" most likely isn't enough. You should include what file was worked on, in relation to what feature. This will help other developers to see what you committed, and walk back any changes if needed during bug fixing.
 
 ## Pre-Commit Pipeline
+To help keeps things clean throughout the development process, we have added a pre-commit pipeline that should work with GitHub desktop, within PyCharm, and with command line git. These help enforce best coding and style practices as well as minimize small merge conflicts. The following shows the included steps in order of how they are run.
 * Black
 Repo: https://github.com/psf/black
 >* Version: 24.1.1
@@ -164,7 +165,7 @@ Repo: https://github.com/psf/black
 >* Hook: Interrogate
 >* Description: Runs the interrogate tool to check for missing docstrings in Python code. The specified arguments include verbosity, ignore init, and setting a failure threshold.
 
-To run all of these in pycharm:
+To force run all of these in command line:
 ```
 poetry run pre-commit run --all-files
 ```
