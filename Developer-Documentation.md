@@ -75,19 +75,19 @@ The one admin has the following credentials:
 ```bash
 poetry run python manage.py seed_absence_requests
 ```
-
+Seeds the database with 25 Absence request forms
 
 ### Seed Work Orders
 ```bash
 poetry run python manage.py seed_work_orders
 ```
-
+Seeds the database with 25 Work Order forms
 
 ### Seed Travel Authorizations
 ```bash
 poetry run python manage.py seed_travel_authorizations
 ```
-
+Seeds the database with 25 Travel authorization forms.
 
 ### One command that does all
 ```bash
