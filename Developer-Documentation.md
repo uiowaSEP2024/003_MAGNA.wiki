@@ -169,6 +169,21 @@ To force run all of these in command line:
 ```
 poetry run pre-commit run --all-files
 ```
+ 
+## New HTML page that uses the common header
+When creating a new html page, in order to enforce coherency, you can use the following template for your html file. This extends from a built, base.html, that includes a top bar with the magna logo and quick links to forms if the user is logged in.
+```html
+{% extends "base.html" %}
+
+{% block title %}***PAGE NAME*** - Magna{% endblock %}
+
+{% load static %}
+
+{% block content %}
+***PAGE CONTENT***
+{% endblock %}
+```
+
 
 ## Creating a new form
 1. In forms/models: add a new class containing your desired information ([Django fields](https://docs.djangoproject.com/en/5.0/ref/models/fields/))
