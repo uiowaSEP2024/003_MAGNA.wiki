@@ -75,19 +75,34 @@ The one admin has the following credentials:
 ```bash
 poetry run python manage.py seed_absence_requests
 ```
+
+
+### Seed Work Orders
+```bash
+poetry run python manage.py seed_work_orders
+```
+
+
+### Seed Travel Authorizations
+```bash
+poetry run python manage.py seed_travel_authorizations
+```
+
+
 ### One command that does all
 ```bash
 python setup.py
 ```
-
-
-### seed_absence_request 
-This command seeds several absence requests in order to test the approval for this form.
-
+For developer convenience, we have provided an easy, all-in-one command to do all of the above for you. The command will prompt you if you would like to flush and seed the database, this should be done if it is your first time setting up, or if you would like to fully reset the database with all seeded values. This does come with the following prerequisites:
+1. Python 3.11 or greater is installed.
+2. Poetry version 1.2.2 or greater.
+3. You have navigated to the base directory (003_MAGNA)
 
 
 ## Commit messages
-During development, multiple commit prefixes were used to make parsing commits easier. These are:
+During development, multiple commit prefixes were used to make parsing commits easier. When making a commit, it is best practice to structure your commit as one of the codes below followed by a colon and a short sentence of what you did. 
+
+Codes: 
 BUG: - Fix for runtime crash or incorrect result​
 
 COMP: - Compiler error or warning fix​
@@ -105,6 +120,8 @@ WIP: - Work In Progress not ready for merge​
 RM: - Removing files/ dead code​
 
 ADD: - Adding New functionality​
+
+TEST: - Adding tests
 
 These also must be paired with a detailed commit message. Simply saying "worked on html" most likely isn't enough. You should include what file was worked on, in relation to what feature. This will help other developers to see what you committed, and walk back any changes if needed during bug fixing.
 
