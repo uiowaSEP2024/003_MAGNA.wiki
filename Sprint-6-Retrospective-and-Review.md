@@ -6,7 +6,9 @@
 
 ### **Areas for Improvement:**
 
-## Burn Down Chart
+## Burn Down
+![Screenshot 2024-05-02 at 8 49 06 AM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/497b555d-dfcd-4e5e-ad61-d42cd3db1079)
+ Chart
 
 ## Metrics
 _**Points Planned: **_
