@@ -17,7 +17,8 @@ In Sprint 6, significant strides were made in several areas of development. Comp
 - **Bug Identification Efficiency**: Implement more rigorous testing phases earlier in the development cycle to identify and resolve bugs more promptly.
 
 ## Burn Down Chart
-![Burn Down Chart](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/497b555d-dfcd-4e5e-ad61-d42cd3db1079)
+<img width="634" alt="Screenshot 2024-05-02 at 4 48 42 PM" src="https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/d11429cb-8bf2-425d-9298-fea2c84aeb37">
+
 
 ## Metrics
 _**Points Planned:**_ TBD
