@@ -241,16 +241,56 @@ urlpatterns = [
 poetry run python makemigrations
 ```
 
-## Forms App
-A place where the documentation for the forms app will eventually live
+DEV DOCS
 
-## Home App
+# Forms
+## Management/Commands
+- seed_absence_requests.py
+- seed_travel_authorization.py
+- seed_work_orders.py
+
+## Migrations
+Holds all a history of changes in the database to allow the developer to see changes made over time, revert to any version of the database, and any new changes made to the database through the model and migrations will be stored in this directory. The migrations will have a number, followed by a few words that may help narrow down what it does and then some will have a number at the end. Any migrations with the same prepended number do not necessarily do the same thing, this is two to developers creating migrations on different branches at the same time. The number gives a general outline of in what order the migrations were created, lowest being the earliest. All migrations in this folder relate to a form available on our product. This includes: 
+- Absence Request
+- Travel Authorization
+- Work Order
+- Job PDFs
+
+## Templates
+The Templates directory holds the html pages for all of the form in our application, excluding the login which we do not count as one of our core forms. These htmls are extended from a base html that is in the templates folder of the home directory. Any javascript can be found in the static/js/ directory, and any styling can be found in the static/css/ directory. The basic format of the html pages is as follows below:
+```html
+{% extends "base.html" %}
+
+{% block title %}Name of Page - Magna{% endblock %} <!-- We insert in the name of the page that will show up in the tab bar here. -->
+
+{% load static %}
+
+{% block content %}
+
+```
+
+## Tests
+
+## __init__.py
+
+## admin.py
+
+## apps.py
+
+## forms.py
+
+## models.py
+
+## views.py
+
+
+# Home App
 A place where the documentation for the home app will eventually live
 
-## Login App
+# Login App
 A place where the documentation for the login app will eventually live
 
-## Management App
+# Management App
 A place where the documentation for the management app will eventually live
 
 # Workflows App
