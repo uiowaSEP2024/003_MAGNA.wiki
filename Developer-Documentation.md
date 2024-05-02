@@ -103,6 +103,7 @@ For developer convenience, we have provided an easy, all-in-one command to do al
 During development, multiple commit prefixes were used to make parsing commits easier. When making a commit, it is best practice to structure your commit as one of the codes below followed by a colon and a short sentence of what you did. 
 
 Codes: 
+
 BUG: - Fix for runtime crash or incorrect result​
 
 COMP: - Compiler error or warning fix​
