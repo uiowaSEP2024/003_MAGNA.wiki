@@ -169,6 +169,22 @@ To force run all of these in command line:
 ```
 poetry run pre-commit run --all-files
 ```
+
+## Code Coverage
+# Python Testing with PyTest
+In order to get the most recent code coverage report, in the terminal, in the main directory (003_MAGNA), run one of the following commands:
+```bash 
+poetry run pytest --cov-report html:cov_html --cov-branch --cov
+```
+The above command will look at your PyTest tests that gave been written, run them, and output how many passed/failed. A more detailed report however can be found by viewing the index.html file located in the cov_html directory. This page when viewed in your browser will show what lines are covered, missing, branches, partials, and the ability to look into each specific file and see a color coded guide of the status of the code.
+# JavaScript Testing with Jest
+```bash 
+npx jest --coverage
+```
+This command does similar to the previous command for pytest, but this will run the jest tests for the javascript elements in the codebase. The index file for for this report is located at coverage/lcov-report/index.html.
+
+# Cucumber Testing
+
  
 ## New HTML page that uses the common header
 When creating a new html page, in order to enforce coherency, you can use the following template for your html file. This extends from a built, base.html, that includes a top bar with the magna logo and quick links to forms if the user is logged in.
