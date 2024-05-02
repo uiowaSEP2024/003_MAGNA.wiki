@@ -172,19 +172,19 @@ poetry run pre-commit run --all-files
 ```
 
 ## Code Coverage
-# Python Testing with PyTest
+### Python Testing with PyTest
 In order to get the most recent code coverage report, in the terminal, in the main directory (003_MAGNA), run one of the following commands:
 ```bash 
 poetry run pytest --cov-report html:cov_html --cov-branch --cov
 ```
 The above command will look at your PyTest tests that gave been written, run them, and output how many passed/failed. A more detailed report however can be found by viewing the index.html file located in the cov_html directory. This page when viewed in your browser will show what lines are covered, missing, branches, partials, and the ability to look into each specific file and see a color coded guide of the status of the code.
-# JavaScript Testing with Jest
+### JavaScript Testing with Jest
 ```bash 
 npx jest --coverage
 ```
 This command does similar to the previous command for pytest, but this will run the jest tests for the javascript elements in the codebase. The index file for for this report is located at coverage/lcov-report/index.html.
 
-# Cucumber Testing
+### Cucumber Testing
 To run the cucumber tests, the command is simple, but it does come with a few prerequisites that will be listed below. Alongside this, when running the tests it will be opening, running, and closing tabs of a variety of browsers. This will make it difficult to do anything else on your computer as it will constantly redirect you. We found it is best to let it run its course and then resume with productivity. 
 ```bash 
 poetry run behave
