@@ -36,9 +36,7 @@ _**Cucumber Tests: 2355/2423 steps passed**_
 
 
 ## MVP Summary
-*
-
-
+* Currently the MVP is hosted on Heroku with a setup and seeded database. There are multiple working forms and admin specific features.
 
 
 ### **Goals for Sprint 6:**
