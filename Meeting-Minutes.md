@@ -1,4 +1,15 @@
-# Meeting 04-30-2024
+# Meeting Date: May 2, 2024
+
+**Attendees:**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda:**
+Final Presentation Preparation: Focus on rehearsing the presentation, refining slides, and ensuring all team members are aligned with the content and delivery.
+
+# Meeting Date: May 1, 2024
 
 **Attendees**
 * Charles Wilmot
@@ -7,22 +18,9 @@
 * Trey Eckenrod
 
 **Agenda**
-The primary goal of this meeting was to continue working on finding bugs and fixing them. We also worked on cleaning up testing and discussing possible CSS changes.
+Integration and Documentation Completion: Ensure all PRs (Pull Requests) are merged into the main branch. Address remaining bugs and finalize all project documentation for both users and developers.
 
-
-# Meeting 04-29-2024
-
-**Attendees**
-* Charles Wilmot
-* Chase Ditmer
-* Spencer Blackwell
-* Trey Eckenrod
-
-**Agenda**
-The primary goal of this meeting was to prepare for our 5 min rehearsal demo. We read through the provided documentation and prepared a powerpoint presentation for class.
-
-
-# Meeting 04-28-2024
+# Meeting Date: April 30, 2024
 
 **Attendees**
 * Charles Wilmot
@@ -31,13 +29,36 @@ The primary goal of this meeting was to prepare for our 5 min rehearsal demo. We
 * Trey Eckenrod
 
 **Agenda**
-The primary goal of this meeting was go through the product and find all the bugs we can.
+Bug Fixing and CSS Refinement: Continue the process of identifying and resolving bugs. Discuss and implement necessary CSS changes to improve UI aesthetics and user experience.
+
+
+# Meeting Date: April 29, 2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+Rehearsal for Demonstration: Conduct a full run-through of the upcoming demonstration, including a review of the PowerPoint presentation and discussion of key talking points and responses to potential questions.
+
+
+# Meeting Date: April 28, 2024
+
+**Attendees**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda**
+Bug Hunt: Systematically search for and document all identifiable bugs in the software.
 
 **Action Items**
-We assigned each other issue's and bugs to work on before the next meeting.
+Assign specific bugs and issues to team members for resolution prior to the next meeting.
 
-
-# Meeting 04-25-2024
+# Meeting Date: April 25, 2024
 
 **Attendees**
 * Charles Wilmot
@@ -46,23 +67,22 @@ We assigned each other issue's and bugs to work on before the next meeting.
 * Trey Eckenrod
 
 **Agenda**
-The primary goal of this meeting was prepare final action items and discuss visibility permissions
+Finalization of Action Items and Permissions Discussion: Address final tasks required for project completion, focusing on user experience improvements and permission settings.
 
 **Action Items**
-- [ ] Workflow Testing
-- [ ] Clean Up Onboarding
-- [ ] Test Onboarding
+- [ ] Conduct comprehensive testing of workflows
+- [ ] Streamline and test the onboarding process
 - [ ] JavaScript Jest Testing
 - [ ] Travel Authorization UI/UX
-- [ ] User Documentation
-- [ ] Developer Documentation
+- [ ] Finalize user and developer documentation
 - [ ] Bugs
 - [ ] Final Presentation
 - [ ] Job Post PDF Builder Additions
 - [ ] User Permissions
-- [ ] Add Email Notifications for all submissions
+- [ ] Implement and test email notifications for all submissions
 
 **Notes**
+Established visibility permissions for various sections of the platform to ensure appropriate access rights (e.g., Manager Dashboard visible only to managers and HR).
 
 Forms: Visible by All
 
@@ -81,7 +101,7 @@ Workflows: Visible by Admin
 Onboarding: Visible by HR
 
 
-# Meeting 04-24-2024
+# Meeting Date: April 24, 2024
 
 **Attendees**
 * Charles Wilmot
@@ -90,7 +110,7 @@ Onboarding: Visible by HR
 * Trey Eckenrod
 
 **Agenda**
-The primary goal of this meeting was practice for our presentation in class
+Presentation Practice: Focus on delivering a smooth and well-coordinated presentation for the upcoming class session.
 
 **Action Items**
 None
@@ -98,7 +118,7 @@ None
 **Notes**
 None
 
-# Meeting 04-23-2024
+# Meeting Date: April 23, 2024
 
 **Attendees**
 * Charles Wilmot
@@ -107,7 +127,7 @@ None
 * Trey Eckenrod
 
 **Agenda**
-The primary goal of this meeting was build our power point for the performance review
+PowerPoint Development for Performance Review: Develop and refine the PowerPoint presentation for the upcoming performance review, focusing on highlighting project achievements and challenges.
 
 **Action Items**
 None
