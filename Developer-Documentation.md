@@ -184,7 +184,15 @@ npx jest --coverage
 This command does similar to the previous command for pytest, but this will run the jest tests for the javascript elements in the codebase. The index file for for this report is located at coverage/lcov-report/index.html.
 
 # Cucumber Testing
-
+To run the cucumber tests, the command is simple, but it does come with a few prerequisites that will be listed below. Alongside this, when running the tests it will be opening, running, and closing tabs of a variety of browsers. This will make it difficult to do anything else on your computer as it will constantly redirect you. We found it is best to let it run its course and then resume with productivity. 
+```bash 
+poetry run behave
+```
+To successfully run the tests you need to following:
+1. The local server running, see above commands
+2. Microsoft Edge installed on computer
+3. FireFox installed on computer
+4. Chrome installed on computer
  
 ## New HTML page that uses the common header
 When creating a new html page, in order to enforce coherency, you can use the following template for your html file. This extends from a built, base.html, that includes a top bar with the magna logo and quick links to forms if the user is logged in.
