@@ -1,3 +1,14 @@
+# Meeting Date: May 3, 2024
+
+**Attendees:**
+* Charles Wilmot
+* Chase Ditmer
+* Spencer Blackwell
+* Trey Eckenrod
+
+**Agenda:**
+Quick meeting to practice the presentation before the final class.
+
 # Meeting Date: May 2, 2024
 
 **Attendees:**
