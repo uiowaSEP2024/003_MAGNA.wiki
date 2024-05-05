@@ -207,11 +207,66 @@ After logging in as a **Admin**, you will see the main dashboard with various op
 - **Step 16:** Fill out `Signature`.
 - **Step 17:** Click `Submit`.
 
-## 9. Troubleshooting and Support
+## 9. Management Dashboard
+### Absence Requests
+#### Approve / Deny Requests
+- **Step 1:** View `Current Requests`
+- **Step 2:** If denied, click `Reject`
+- **Step 3:** If pending, click `Pending`
+- **Step 4:** If accept, click `Accept`
+- **Step 5:** To view the calendar, click `Calendar`
+- **Step 6:** To view completed requests, click `Completed Requests`
+
+#### Modify Workflow
+- **Step 1:** To change a step, select `Manager, HR, or Admin`
+- **Step 2:** To add step below, click `Add Below`
+- **Step 3:** To remove step below, click `Remove`
+- **Step 4:** To save changes, click `Save Changes`
+
+### Work Orders
+#### Approve / Deny Requests
+- **Step 1:** View `Current Requests`
+- **Step 2:** If denied, click `Reject`
+- **Step 3:** If pending, click `Pending`
+- **Step 4:** If accept, click `Accept`
+- **Step 5:** To view completed requests, click `Completed Requests`
+
+#### Modify Workflow
+- **Step 1:** To change a step, select `Manager, HR, or Admin`
+- **Step 2:** To add step below, click `Add Below`
+- **Step 3:** To remove step below, click `Remove`
+- **Step 4:** To save changes, click `Save Changes`
+
+### Travel Authorization
+#### Approve / Deny Requests
+- **Step 1:** View `Current Requests`
+- **Step 2:** If denied, click `Reject`
+- **Step 3:** If pending, click `Pending`
+- **Step 4:** If accept, click `Accept`
+- **Step 5:** To view completed requests, click `Completed Requests`
+
+#### Modify Workflow
+- **Step 1:** To change a step, select `Manager, HR, or Admin`
+- **Step 2:** To add step below, click `Add Below`
+- **Step 3:** To remove step below, click `Remove`
+- **Step 4:** To save changes, click `Save Changes`
+
+### Onboard Employee
+- **Step 1:** Click `Onboard Employee`.
+- **Step 2:** Fill out `Username`.
+- **Step 3:** Fill out `Full Name`.
+- **Step 4:** Fill out `Your Email Address`.
+- **Step 5:** Fill out `Password`.
+- **Step 6:** Fill out `Confirm Password`.
+- **Step 7:** Fill out `Clock Number`.
+- **Step 8:** Select `Job`.
+- **Step 9:** Click `Save Employee and Submit`.
+
+## 10. Troubleshooting and Support
 
 For any issues or questions, refer to the troubleshooting section or contact the support team.
 
-## 10. Logging Out
+## 11. Logging Out
 
 To ensure the security of your data, remember to log out after using the app:
 
