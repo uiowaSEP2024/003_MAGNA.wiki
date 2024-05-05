@@ -20,8 +20,10 @@
     - Tracking a Work Order
 8. Travel Authorization
     - Filling Out a Travel Authorization Form
-9. Troubleshooting and Support
-10. Logging Out
+9. Management Dashboard
+10. User Roles and Permissions
+11. Logging Out 
+12. Troubleshooting and Support
 
 ---
 
@@ -48,16 +50,6 @@ Welcome to the Magna Kiosk App user guide. This guide is designed to help you na
 - **Step 2:** Enter your assigned `Username`.
 - **Step 3:** Enter your `Password`.
 - **Step 4:** Click `Login` to access the dashboard.
-
-## x. User Roles and Permissions
-- Kiosk User
-> - Filling out forms and view jobs
-- Manager
-> - Accept or Deny Requests
-- Human Resources
-> - Onboard Employees and Post Jobs 
-- Admin
-> - Manage Workflows
 
 ## 3. Navigating the Dashboard
 
@@ -262,11 +254,21 @@ After logging in as a **Admin**, you will see the main dashboard with various op
 - **Step 8:** Select `Job`.
 - **Step 9:** Click `Save Employee and Submit`.
 
-## 10. Troubleshooting and Support
+## 10. User Roles and Permissions
+- Kiosk User
+> - Filling out forms and view jobs
+- Manager
+> - Accept or Deny Requests
+- Human Resources
+> - Onboard Employees and Post Jobs 
+- Admin
+> - Manage Workflows
+
+## 11. Troubleshooting and Support
 
 For any issues or questions, refer to the troubleshooting section or contact the support team.
 
-## 11. Logging Out
+## 12. Logging Out
 
 To ensure the security of your data, remember to log out after using the app:
 
