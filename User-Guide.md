@@ -268,8 +268,38 @@ After logging in as a **Admin**, you will see the main dashboard with various op
 
 For any issues or questions, refer to the troubleshooting section or contact the support team.
 
+Kiosk users are unable to view the current requests page due to the security risk of the lack of a login. Employees who submit requests will have to check their email for confirmations on the submitted requests.
+
 ## 12. Logging Out
 
 To ensure the security of your data, remember to log out after using the app:
 
 - **Step 1:** Click `Log Out` in the top right corner of the dashboard.
+
+## 13. FAQ
+### Kiosk
+> Q: How do I know if my request was submitted successfully?
+> A: When submitting a request, on a successful submission the user will be redirected to the home page with a message confirming its success. The user will also be emailed a confirmation email with the details of the submission.
+
+> Q: Can I view my current requests on the Kiosk?
+> A: No, due to the lack of a login on the kiosk the capabilities to view the requests are only given to the administrators, any requests can be seen in the email sent.
+
+### Management
+> Q: As an administrator how do I add an employee
+> A: When logged in as an administrator, on the homepage there will be an “Onboard employee” card that once clicked on will pull up a form with all the information to create an employee and once submitted that employee will be added to the database.
+
+## License
+- The hosting service used for initial development is Heroku but Magna plans on moving away from Heroku and using their own deployment software.
+- The database used for the start was a free postgres database but once Magna takes over they will use their own licensed database.
+- Currently everything else implemented in the project is open source. 
+
+## Contact Information
+- University of Iowa Team
+> [chassedittme@gmail.com](mailto:chassedittme@gmail.com)	
+> [chazwilmot@gmail.com](mailto:chazwilmot@gmail.com)
+ 
+ 
+- Magna Development Team
+ > *TO BE FILLED*
+ > *TO BE FILLED*
+ > *TO BE FILLED*
