@@ -21,11 +21,17 @@ In Sprint 6, significant strides were made in several areas of development. Comp
 
 
 ## Metrics
+
 _**Points Planned:**_ 47
+
 _**Points Completed:**_ 39
+
 _**Points Added:**_ 5
+
 _**Points Leftover:**_ 4
+
 _**PyTest Coverage:**_ TBD
+
 _**Cucumber Tests: steps passed**_ TBD
 
 ## MVP Summary
