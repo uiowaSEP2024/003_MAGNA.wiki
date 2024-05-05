@@ -24,6 +24,9 @@
 10. User Roles and Permissions
 11. Logging Out 
 12. Troubleshooting and Support
+13. FAQ
+14. License
+15. Contact Information
 
 ---
 
@@ -288,12 +291,12 @@ To ensure the security of your data, remember to log out after using the app:
 > Q: As an administrator how do I add an employee
 > A: When logged in as an administrator, on the homepage there will be an “Onboard employee” card that once clicked on will pull up a form with all the information to create an employee and once submitted that employee will be added to the database.
 
-## License
+## 14. License
 - The hosting service used for initial development is Heroku but Magna plans on moving away from Heroku and using their own deployment software.
 - The database used for the start was a free postgres database but once Magna takes over they will use their own licensed database.
 - Currently everything else implemented in the project is open source. 
 
-## Contact Information
+## 15. Contact Information
 - University of Iowa Team
 > [chassedittme@gmail.com](mailto:chassedittme@gmail.com)	
 > [chazwilmot@gmail.com](mailto:chazwilmot@gmail.com)
