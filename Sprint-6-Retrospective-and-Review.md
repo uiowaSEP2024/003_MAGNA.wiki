@@ -30,9 +30,9 @@ _**Points Added:**_ 5
 
 _**Points Leftover:**_ 4
 
-_**PyTest Coverage:**_ TBD
+_**PyTest Coverage:**_ 91%
 
-_**Cucumber Tests: steps passed**_ TBD
+_**Cucumber Tests: steps passed**_ x/x
 
 ## MVP Summary
 The Minimum Viable Product (MVP) is effectively feature complete. It includes a fully operational UI/UX overhaul, the ability to view completed requests, new onboarding processes, and enhanced workflow features. We've also implemented new seeding to better demonstrate the product's capabilities.
