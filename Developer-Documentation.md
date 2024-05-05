@@ -294,33 +294,121 @@ A place where the documentation for the login app will eventually live
 A place where the documentation for the management app will eventually live
 
 # Workflows App
-## Models
-### Workflow
-The workflow model is a model meant to represent the workflow of a specific form. This model consists of two fields:
-* steps (A JSONField, decoded into a list.) - represents the steps for a form to take after submission
-* form_name (A charfield) - the name of the form the workflow is supposed to apply to
+## Management/Commands
+The workflows app is home to the seed_workflows command. This is stored under the workflows app, and is found at workflows/management/commands. These seed a workflow for each form into the database, with some predefined steps. Developers can run them by opening their virtual environment and running:\
+`python manage.py seed_workflows`\
+After that, the command will run seeding 3 workflows into the database. Each workflow has a list of steps and the name of the form its attached to. These fields are as follows for the 3 examples:\
+Workflow 1:\
+`step_time_off = ["manager", "hr"]`\
+`form_name_time_off = "Absence Request`'\
+Workflow 2:\
+`steps_work_order = ["manager"]`\
+`form_name_work_order = "Work Order`'\
+Workflow 3:\
+`steps_travel_auth = ["manager", "hr"]`\
+`form_name_travel_auth = "Travel Authorization"`\
 
-## Views
-### Index
-The index view is a temporary view, meant to just create the new page and act as a placeholder until the UI design has been more fleshed out. 
-This view also redirects the user if they are a kiosk user.
-Inputs: request - same as all forms, the type of request
-Outputs: Returns either the html page, or if the user is a kiosk, the home page.
+For all of these commands, the first field corresponds to the `steps` field for each workflow model. The second field corresponds to the `form_name` field of the workflow model.\
+**If you haven't already, this step must be run prior to attempting to submit a form, or edit a workflow.** This is because the system expects there to be at least one workflow for each form on submission. If this is not the case, the form submission will fail. After this command has been run, the workflow editing and form submission should function as intended. \
+On a successful run of the command, the console should output the following message:\
+`Seeded the database with the example workflow.`\
+Developers wishing to modify this message, or add other messages can do so at the bottom of the file.\
+If developers wish to modify the creation of the workflow objects for each of the examples, they can do so by modifying the variables given, or by modifying the Workflow.object.create functionality in the seed_workflows.py file.
+## Migrations
+The migrations for the workflows app can be found in workflows/migrations. Here a developer can see the modification to the database that were generated during development. Developers, if they so wish, can also revert back to earlier versions of the database using these migrations.\
+Migrations have 3 components in their naming scheme. First, it will have a set of numbers, denoting the order of the migrations that were created for this app. 0001 would be the oldest, usually an initial migration created to set up a model. Secondly, the workflow has a short name denoting what it does. Keeping with our 0001 example, in this case, the short name is initial, letting us know this was the initial migration. Finally, some migrations will have a number at the end. This is usually never used, generally only seen when you have conflicting migrations.\
+In the case of workflows, we have 3 migrations:
+* 0001_initial.py
+* 0002_remove_workflow_status_workflow_form_name_and_more.py
+* 0003_workflow_created_at.py
 
-### modify_workflows
-The modify workflows view is a temporary view, meant to get a basic version of the list modification working. 
-This view is currently broken. It is supposed to serve the user the modifyWorkflows form, however this currently does not work.
-Inputs: request - same as all forms, the type of request
-Outputs: A redirect when the form is submitted.
+### 0001_initial.py
+The first migration, number 0001, creates the initial model for the Workflow table. It then sets up two fields, ID (which is a default field) and status. ID is a default value, which all models will have. Generally, the id is a unique identifier for each tuple in the table. 1, for example, would be the first workflow we have created. Status was initially meant to be the status of the form tied to the workflow. It has 4 options:
+* Submitted\
+Means the form has just been submitted
+* Manager Review\
+Means the form is waiting to be reviewed by a manager
+* HR Review\
+Means the form is waiting to be reviewed by HR
+* Approved\
+Means the form is approved.
+This initial model was never used in any implementation. It was initially thought that this would be the way workflows would work as a model. However, this wound up being changed in our second migration. 
 
-## Forms
-### modifyWorkflows (form)
-This is a form that is meant to take a specific index of the list, and replace the item at the index (mostly handled in the view)
-The reason for the limit on index is so that as items are added and removed, a new iteration of the form can be displayed, with the index automatically set.
-This form consists of two fields:
-* new_item (a choice field) - The item that should be loaded in to that index
-* replace_index (an integer field) - the index of the list that should be replaced.
+### 0002_remove_workflow_status_workflow_form_name_and_more.py 
+This migration, number 0002, was created during the first implementation of workflows, and thus, removed some fields. It removes the status field (as that was moved to forms) and adds the form_name field and steps field. The form_name field is a string, which is just supposed to be the name of the form, in camel case, spaces included. The steps field is a JSON field, with it defaulting to a list. This is meant to be a list of strings, where the information inside the string is the name of the role of the next step.
+This was used for the first part of workflows implementation. Both of these fields still exist in the current iteration.
 
-## Tests
-### test_workflow_creation_with_valid_data
-This test is meant to test that a workflow can be created with valid data. This test is passing.
+### 0003_workflow_created_at.py
+This migration is quite simple, adding the created_at field. This field is a date field, auto filling with the current date and time that a new workflow instance was created at. This is because, when modifying a workflow, we actually create a new instance, as not to break older forms that are still being routed on their original workflow. This field is autofilled when a new workflow instance is created.
+
+## Templates
+All templates for workflows can be found under workflows/templates. Templates are the basic html files that django uses when displaying a page. While these can have CSS and JavaScript, in order to improve the user experience, those must be loaded. These htmls are extended from a base html that is in the templates folder of the home directory. Any javascript can be found in the static/js/ directory, and any styling can be found in the static/css/ directory. The basic format of the html pages is as follows below:
+```html
+{% extends "base.html" %}
+
+{% block title %}Name of Page - Magna{% endblock %} <!-- We insert in the name of the page that will show up in the tab bar here. -->
+
+{% load static %}
+
+{% block content %}
+
+<!-- We put the actual content of the page we want to display here -->
+
+{% endblock %}
+
+```
+We have two templates under workflows. These are:
+* management-dash.html
+* modify_workflows_form.html
+
+### management-dash.html
+The management dashboard's html is relatively similar to the home page. Firstly, upon opening the file, you can see the basic format as described above. Then, as on many of our pages, we need a spot to write messages to the screen. This is done in a block, part of which is implemented in django's template language. This language, designed to be simple and used for passing variables to the html files. We pass in messages, so we can see it in a block as so:
+```html
+{% if messages %}
+
+    <div class="messages">
+        {% for message in messages %}
+        <div class="{% if message.tags %}{{ message.tags }}{% endif %}">
+            {{ message }}
+        </div>
+            {% endfor %}
+    </div>
+    {% endif %}
+```
+Here, we check if there are any messages. If there is not, we don't display anything.\
+If there is, we use the css class for messages (found in the static/css/styles.css file) and loop over the messages that we have. We then check if the message tag, such as error, matches with another css class that changes the color. We then use the `{{ message }}` block to display the message text, then we close the inner div, close the for loop, and close the outer div, before closing the if statement.
+Other than the messages, the management-dash html is simple. In the body, we first display the name of the form, followed by two links, enclosed in a div. Each button has its own css class, `management-container` that is used to create the hover effect we see on the html page. We then use an html `<a>` tag to enclose the link. We use the href tag to link to the page that button should link to. For example, we'll use the first button on the page, the approve/deny requests for the absence request form.
+
+```html
+<div class="management-container">
+        <a href="/requests/AbsenceRequest" class="card-link" id="absence-request-approval-page">
+            <div class="card">
+                <h2>Approve/Deny Requests</h2>
+            </div>
+        </a>
+```
+The card link class is used for further styling. More can be found in the static/css/styles.css file. The id is important, as our cucumber front end tests use this to actually click on the link. Without it, the button is not given an id, and the test will fail. Inside of the <a> tag, we have a card class, where we then show the text to Approve/Deny requests. If we have another button, we place it below. If not, we use a <br> tag to include a line break.\
+This is the same process for each form, however the link changes to match the name of the form, in camel case, with the spaces removed.\
+The button for modifying workflows is locked behind admins. In order to make sure only admin users can see the links to these pages, we use a django template language line:
+```
+{% if current_user.role == "admin" %}
+
+```
+This simply checks if the current user has the admin role. Other than being closed by an `{% endif %}` tag, the html is similar, but it does also have a changed link. The link to modify any workflow for a form follows the format:\
+`modify-workflow/Form Name`\
+The form name is the name of the form, with any spaces, and both letter capitalized. This must match the form_name field in the workflow model you are trying to edit.\
+At the very bottom of the file, there is a link to the employee onboarding page. This follows the same format as all other buttons on this page, except that both HR and admin users can see this card. The card's link is also different, being simply `/onboard`
+The entire onboarding button looks like:
+``` html
+<h2>Onboard Employee</h2>
+        <div class="management-container">
+            {% if current_user.role == "hr" or current_user.role == "admin"%}
+                <a href="/onboard" class="card-link" id="onboard">
+                    <div class="card">
+                        <h2>Onboard Employee</h2>
+                    </div>
+                </a>
+            {% endif %}
+        </div>
+```
+
