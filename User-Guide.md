@@ -4,22 +4,12 @@
 
 1. Introduction
 2. Getting Started
-    - Login Process
 3. Navigating the Dashboard
-    - Overview of Options
 4. Time Off Requests
-    - Creating a New Request
-    - Viewing Current Requests
 5. Job Postings
-    - Creating a New Posting
-    - Searching and Viewing Postings
 6. HR Safety and Well Being
-    - Accessing Information and Resources
 7. Work Order Submissions
-    - Submitting a Work Order
-    - Tracking a Work Order
 8. Travel Authorization
-    - Filling Out a Travel Authorization Form
 9. Management Dashboard
 10. User Roles and Permissions
 11. Logging Out 
