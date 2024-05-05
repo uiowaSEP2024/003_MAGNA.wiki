@@ -412,3 +412,36 @@ The entire onboarding button looks like:
         </div>
 ```
 
+### modify-workflows.html
+The other template in the workflows folder is the modify-workflows.html file. This html file gets multiple variables passed in from the view. These include:
+* form_name\
+The human readable name of the form, spaces included.
+* forms\
+The state of one of the embedded forms on the page.
+* steps\
+The steps, listed as a string, for the workflow.
+* step_num\
+The steps, indexed at 1, so that we can display that to the user.\
+This page uses multiple embedded html forms, with each step of the workflow being it's own form. We set up an html form like usual, and then use django's template language to iterate over forms, steps, and step_num. 
+```html
+{% for form, step, step_num in form_steps %}
+```
+Then we use a div called workflows grid, in order to lay it out in a specific pattern. Then, a select tag is used in order to let the user select a new step from a dropdown. Then, in a "row" next to the select, we have a form_index submit (which is used to track the index) and two action buttons, for add and remove. The add button is wrapped in an if statement, making sure it does not appear on the first form. This is so we cannot remove the only step in a workflow. These then pass an action to the view when the submit button at the bottom of the page is selected. We then iterate over the amount of steps for each of the forms we need.
+
+## Tests
+Workflow's model and view tests are located under the testing file for workflows (workflows/tests). There's multiple tests in here for the views and the models that are implemented in workflows. These are:\
+* test_workflow_creation_with_valid_data
+* test_workflow_creation_with_missing_form_name
+* test_workflow_creation_with_missing_step
+* test_modifyWorkflow_form
+* test_index_kiosk
+* test_index_manager
+* test_save_changes_get
+* test_save_changes_steps_success
+* test_modify_workflows_get
+* test_modify_workflows_post_add
+* test_modify_workflows_post_remove
+* test_modify_workflows_post_remove_first_step
+* test_modify_workflows_post_save
+* test_modify_workflows_invalid_action
+All of these tests do what the name says. They can be run by running `pytest workflows/tests/test_workflow.py` or by running all tests using the `pytest` command.
