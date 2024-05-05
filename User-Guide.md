@@ -288,11 +288,15 @@ To ensure the security of your data, remember to log out after using the app:
 
 ## 15. Contact Information
 - University of Iowa Team
-> [chassedittme@gmail.com](mailto:chassedittme@gmail.com)	
+> [chassedittme@gmail.com](mailto:chassedittme@gmail.com)
+	
 > [chazwilmot@gmail.com](mailto:chazwilmot@gmail.com)
+
  
  
 - Magna Development Team
  > *TO BE FILLED*
+
  > *TO BE FILLED*
+
  > *TO BE FILLED*
