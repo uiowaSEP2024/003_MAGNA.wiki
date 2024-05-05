@@ -31,6 +31,17 @@ Welcome to the Magna Kiosk App user guide. This guide is designed to help you na
 
 ## 2. Getting Started
 
+### Supported browsers: 
+- Chrome, Firefox, Safari, Edge
+- JavaScript enabled
+- Cookies enabled
+
+### How to Access the App:
+- Visit [https://magna-29c5536cf7f9.herokuapp.com/]
+
+### Initial Setup:
+- First-time users will need to be onboarded by Human Resources
+
 ### Login Process
 
 - **Step 1:** Open the Magna Kiosk App.
@@ -38,15 +49,52 @@ Welcome to the Magna Kiosk App user guide. This guide is designed to help you na
 - **Step 3:** Enter your `Password`.
 - **Step 4:** Click `Login` to access the dashboard.
 
+## x. User Roles and Permissions
+- Kiosk User
+> - Filling out forms and view jobs
+- Manager
+> - Accept or Deny Requests
+- Human Resources
+> - Onboard Employees and Post Jobs 
+- Admin
+> - Manage Workflows
+
 ## 3. Navigating the Dashboard
 
-After logging in, you will see the main dashboard with various options:
+After logging in as a **Kiosk**, you will see the main dashboard with various options:
 
 - **Time Off:** Request time off and view existing requests.
 - **Job Postings:** Create and search for job postings.
 - **HR Safety and Well Being:** Access safety information and resources.
 - **Work Order:** Submit and track maintenance orders.
 - **Travel Authorization:** Request approval for business travel.
+
+After logging in as a **Manager**, you will see the main dashboard with various options:
+
+- **Time Off:** Request time off and view existing requests.
+- **Job Postings:** Create and search for job postings.
+- **HR Safety and Well Being:** Access safety information and resources.
+- **Work Order:** Submit and track maintenance orders.
+- **Travel Authorization:** Request approval for business travel.
+- **Manager Dashboard:** Approve or Deny requests.
+
+After logging in as a **Human Resources**, you will see the main dashboard with various options:
+
+- **Time Off:** Request time off and view existing requests.
+- **Job Postings:** Create and search for job postings.
+- **HR Safety and Well Being:** Access safety information and resources.
+- **Work Order:** Submit and track maintenance orders.
+- **Travel Authorization:** Request approval for business travel.
+- **Manager Dashboard:** Onboard Employees.
+
+After logging in as a **Admin**, you will see the main dashboard with various options:
+
+- **Time Off:** Request time off and view existing requests.
+- **Job Postings:** Create and search for job postings.
+- **HR Safety and Well Being:** Access safety information and resources.
+- **Work Order:** Submit and track maintenance orders.
+- **Travel Authorization:** Request approval for business travel.
+- **Manager Dashboard:** Manage workflows.
 
 ## 4. Time Off Requests
 
