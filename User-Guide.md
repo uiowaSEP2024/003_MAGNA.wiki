@@ -96,56 +96,116 @@ After logging in as a **Admin**, you will see the main dashboard with various op
 - **Travel Authorization:** Request approval for business travel.
 - **Manager Dashboard:** Manage workflows.
 
-## 4. Time Off Requests
+## 4. Absence Requests
 
 ### Creating a New Request
 
-- **Step 1:** Click `Time Off`.
-- **Step 2:** Choose `New Request`.
-- **Step 3:** Fill out the required fields including dates and absence type.
-- **Step 4:** Click `Save Request and Submit`.
+- **Step 1:** Click `Absence Request`.
+- **Step 2:** Enter your `Clock Number`.
+- **Step 3:** Enter your `Full Name`.
+- **Step 4:** Enter your `Email Address`.
+- **Step 5:** Click `next`.
+- **Step 6:** Enter your `Shift`.
+- **Step 7:** Enter your `First Day Absent`.
+- **Step 8:** Enter your `Last Day Absent`.
+- **Step 9:** Enter your `Hours`.
+- **Step 10:** Enter your `Absence Type`.
+- **Step 11:** Click `next`.
+- **Step 12:** Enter your `Advisor Name`.
+- **Step 13:** Click `Submit`.
 
 ### Viewing Current Requests
 
-- **Step 1:** Click `Time Off`.
-- **Step 2:** Select `Current Requests`.
-- **Step 3:** Enter your `Clock Number` to view existing requests.
+- **Step 1:** Click `Management Dashboard`.
+- **Step 2:** Click `Approve/Deny Requests`.
+- **Step 3:** View current requests assigned to you.
 
 ## 5. Job Postings
+
+### Uploading a New Posting
+
+- **Step 1:** Click `Job Postings`.
+- **Step 2:** Select `New Posting`.
+- **Step 3:** Enter the title for the PDF.
+- **Step 4:** Choose the file.
+- **Step 5:** Click `Upload PDF`.
 
 ### Creating a New Posting
 
 - **Step 1:** Click `Job Postings`.
 - **Step 2:** Select `New Posting`.
-- **Step 3:** Enter the title for the PDF and choose the file.
-- **Step 4:** Click `Upload PDF`.
+- **Step 3:** Enter the title.
+- **Step 4:** Add `Text Input`.
+- **Step 4:** Add `Checkbox`.
+- **Step 5:** Click `Generate and Save PDF`.
 
 ### Searching and Viewing Postings
 
 - **Step 1:** Click `Job Postings`.
 - **Step 2:** Use the search bar to find specific postings.
+- **Step 3:** Click `Search`.
+- **Step 4:** Click `Calendar` to sort by date.
+- **Step 5:** Click `A-Z` to sort alphabetically.
 
 ## 6. HR Safety and Well Being
 
-- Access safety guidelines, protocols, and resources via the `HR Safety` section from the main dashboard.
+- Health Resources
+
+- Safety Policies
+
+- Emergency Procedures
+
+- Employee Support
+
+- Workplace Ergonomics
+
+- Conflict Resolution
 
 ## 7. Work Order Submissions
 
 ### Submitting a Work Order
 
 - **Step 1:** Select `Work Order`.
-- **Step 2:** Fill in the details about the machine and issue.
-- **Step 3:** Click `Save Request and Submit`.
-
-### Tracking a Work Order
-
-- **Step 1:** Navigate to the `Work Order` section.
-- **Step 2:** Enter the `Work Order #` to track the status.
+- **Step :** Fill out the `Work Order #`.
+- **Step :** Fill in your name, `Requested By`.
+- **Step :** Fill out the `Shift`.
+- **Step :** Fill out your email, `Reply Email`.
+- **Step :** Fill out the `Requested Completion Date`.
+- **Step :** Click `Next`. 
+- **Step :** Fill out the `Department Affected`.
+- **Step :** Fill out the `Machine Affected`.
+- **Step :** Check if `Quality Issue`.
+- **Step :** Check if `Safety Issue`.
+- **Step :** Check if `Planned`.
+- **Step :** Check if `Sensor Issue`.
+- **Step :** Fill out the `Type of Work`.
+- **Step :** Fill out the `Operation Affected`.
+- **Step :** Click `Next`. 
+- **Step :** Fill out the `Describe Problem`.
+- **Step :** Fill out the `Root Cause`.
+- **Step :** Fill out the `Work Requested`.
+- **Step :** Select your `Advisor`.
+- **Step :** Click `Submit`.
 
 ## 8. Travel Authorization
 
-- To request travel authorization:
-    - Fill out the `Travel Authorization Form` with all required details and submit it for approval.
+- **Step 1:** Fill out `Clock Number`.
+- **Step 2:** Fill out `Full Name`.
+- **Step 3:** Fill out `Email`.
+- **Step 4:** Select `Department`.
+- **Step 5:** Click `Next`. 
+- **Step 6:** Fill out `Destination`.
+- **Step 7:** Select `Departure Date`.
+- **Step 8:** Select `Return Date`.
+- **Step 9:** Click `Next`. 
+- **Step 10:** Check if `Use Personal Car`.
+- **Step 11:** Check if `Use Company Car`.
+- **Step 12:** Check if `Car Rental`.
+- **Step 13:** Check if `Airfare`.
+- **Step 14:** Fill out `Nights of Lodging`.
+- **Step 15:** Select `Department Manager`.
+- **Step 16:** Fill out `Signature`.
+- **Step 17:** Click `Submit`.
 
 ## 9. Troubleshooting and Support
 
