@@ -292,6 +292,10 @@ To ensure the security of your data, remember to log out after using the app:
 	
 > [chazwilmot@gmail.com](mailto:chazwilmot@gmail.com)
 
+> [trey-eckenrod@uiowa.edu](mailto:trey-eckenrod@uiowa.edu)
+
+> [spencer-blackwell@uiowa.edu](mailto:spencer-blackwell@uiowa.edu)
+
  
  
 - Magna Development Team
