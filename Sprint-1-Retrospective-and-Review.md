@@ -48,3 +48,12 @@ Heroku: https://magna-29c5536cf7f9.herokuapp.com/
 
 ## Burn Down Chart
 ![Screenshot 2024-04-15 at 9 25 13 AM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/0ef49bb7-793d-4d4a-a433-73af9e04f191)
+
+## Metrics
+_**Points Planned: 33**_
+
+_**Points Completed: 33**_
+
+_**Points Added: 0**_
+
+_**Points Leftover: 0**_
