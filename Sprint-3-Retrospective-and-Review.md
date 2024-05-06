@@ -19,6 +19,15 @@ The experiences from Sprint 3 highlighted the need for more effective time manag
 ## Burn Down Chart
 ![Screenshot 2024-04-15 at 9 27 02 AM](https://github.com/uiowaSEP2024/003_MAGNA/assets/69732849/6741a4de-35c7-4a5f-bd62-60ce1b596563)
 
+## Metrics
+_**Points Planned: 43**_
+
+_**Points Completed: 36**_
+
+_**Points Added: 0**_
+
+_**Points Leftover: 6**_
+
 
 ## Sprint 4 Goals
 - **Comprehensive UX Testing**: Building on our enhanced testing framework, we aim to dedicate resources to ensure thorough testing of every user interaction path, an evolution of our focus on testing improvements.
