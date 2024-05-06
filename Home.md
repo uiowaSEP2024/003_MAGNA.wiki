@@ -21,5 +21,9 @@ Run Django server
 poetry run python manage.py runserver
 ```
 
-Wikis
+### Wikis
+
 [User Guide](https://github.com/uiowaSEP2024/003_MAGNA/wiki/User-Guide)
+[Developer Documentation](https://github.com/uiowaSEP2024/003_MAGNA/wiki/Developer-Documentation)
+[Known Bugs & Left Over Issues](https://github.com/uiowaSEP2024/003_MAGNA/wiki/Known-Bugs-&-Left-Over-Issues)
+[Meeting Minutes](https://github.com/uiowaSEP2024/003_MAGNA/wiki/Meeting-Minutes)
