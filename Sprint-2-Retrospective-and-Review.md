@@ -42,3 +42,9 @@ _**Points Completed: 36**_
 _**Points Added: 0**_
 
 _**Points Leftover: 0**_
+
+
+## Goals for Sprint 3
+- Working on better testing. We want to develop a comprehensive testing suite, improve our automated GitHub actions, implementing more testing, and start testing documentation.
+
+- Better retrospectives. Sprint 1 and Sprint 2's retrospectives and burn downs have not been much help in improving our process or our development. We want to structure them better, utilize the burn downs more properly, and increase the overall use of them. 
