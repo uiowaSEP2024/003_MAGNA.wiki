@@ -20,3 +20,6 @@ Run Django server
 ``` terminal
 poetry run python manage.py runserver
 ```
+
+Wikis
+[User Guide](https://github.com/uiowaSEP2024/003_MAGNA/wiki/User-Guide)
