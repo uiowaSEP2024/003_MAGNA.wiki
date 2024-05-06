@@ -661,10 +661,118 @@ Explained: This function checks whether a specified clock number exists in the E
 A place where the documentation for the home app will eventually live
 
 # Login App
-A place where the documentation for the login app will eventually live
+## Management/Commands
+The login app is home to the seed_employees command. This is stored under the login app, and is found at login/management/commands. This command seeds the database with multiple example employees. 
+```bash
+poetry run python manage.py seed_employees
+```
+This command adds several different employees to the database, consisting of:
+* 25 Floor: Basic workers interacting with kiosk, not logged into system
+* 5 Kiosks: Logged in on floor kiosks, connect a form with where it was filled out.
+* 5 HR: Employees in Human Resources department
+* 5 Managers: Managers of floor employees
+* 1 Admin: A superuser that has extra permissions 
+
+The usernames and passwords for every role (except admin) follows a simple pattern:  
+> Username: {role name}{#}  
+> Password: {role name}pass{#} 
+ 
+So, for example, the 4th kiosk login will be:  
+> Username: kiosk4
+> Password: kioskpass4  
+
+The one admin has the following credentials:  
+> Username: admin  
+> Password: adminpass123  
+
+## Migrations
+The migrations for the login app can be found in login/migrations. Here a developer can see the modification to the database that were generated during development. Developers, if they so wish, can also revert back to earlier versions of the database using these migrations.\
+Migrations have 3 components in their naming scheme. First, it will have a set of numbers, denoting the order of the migrations that were created for this app. 0001 would be the oldest, usually an initial migration created to set up a model. Secondly, the workflow has a short name denoting what it does. Keeping with our 0001 example, in this case, the short name is initial, letting us know this was the initial migration. Finally, some migrations will have a number at the end. This is usually never used, generally only seen when you have conflicting migrations.\
+In the case of login, we have 3 migrations:
+* 0001_initial.py
+* 0002_alter_employees_options_alter_employee_managers_and_more.py
+* 0003_auto_20240228_1856\
+This migration was used early in development to create a kiosk employee, but does not get used in the current build.
+## Templates
+The templates directory, found at login/templates stores all of the templates for the login app. The two files are login.html and onboard.html. These html files all extend a base html file, found at magna/templates/base.html. Due to this, all of our templates start with the following block of code:
+```html
+{% extends "base.html" %}
+
+{% block title %}Name of Page - Magna{% endblock %} <!-- We insert in the name of the page that will show up in the tab bar here. -->
+
+{% load static %}
+
+{% block content %}
+<!-- This is where the bulk of the html goes that will be displayed on the page -->
+{% endblock %}
+```
+This block handles things such as the top navigation bar of the page. On both html pages, we also have our messages block, meant to display any messages to the user. This is:
+``` html
+{% if messages %}
+    <div class="messages">
+        {% for message in messages %}
+            <div class="{% if message.tags %}{{ message.tags }}{% endif %}">
+                {{ message }}
+            </div>
+        {% endfor %}
+    </div>
+{% endif %}
+```
+This checks if we have any messages, and uses a for loop to iterate over them. We place all of them in a special message div, which can be found in our static/css/styles.css file. 
+### login.html
+The login html is the page the user is shown to login. This has its own special block, which is used to show any errors in the form.
+``` html
+    {% if form.non_field_errors %}
+    <div class="alert alert-danger" role="alert">
+        {% for error in form.non_field_errors %}
+        {{ error }}
+        {% endfor %}
+    </div>
+        {% endif %}
+```
+Other than that, the login.html file is relatively simple. Since we extend django's default login form, we can just call the fields it is looking for.
+#### Form Arguments:
+* Username\
+The username of the employee you are logging into
+* Password\ 
+The password of the user you are logging into.
+Each field, since it is extended from Django's built-in login form, needs a label tag, the field itself, and a place to display any errors. Using the username as an example, we do this with the following block of code:
+``` python
+            {{ form.username.label_tag }}
+            {{ form.username }}
+            {{ form.username.errors }}
+```
+If we wanted to do this on password, just replace the uses of username with password.
+When the user selects the submit button, we use Django's built-in authentication system to check if the credentials are correct.
+
+### onboard.html
+This page shows the entire onboard form, so that HR employees and admins can add new employees to the system.
+The form consists of one page.
+Form Components:
+* Username\
+Input field for the user's username
+* Name\
+Input field for the user's name
+* email\
+An email field for the user's email.
+* Password\
+A password field for the user's password. This is a standard password field.
+* Confirm Password\
+A password field, that must match the new user's password. This is a standard password field.
+* Clock Number\
+A text field, that is the new employees clock number.
+* Role\
+A dropdown menu, allowing the user to be assigned a role. This is either a floor employee, HR or a manager.
+## Tests
+## __init__.py
+## admin.py
+## apps.py
+## forms.py
+## models.py
+## views.py
 
 # Management App
-A place where the documentation for the management app will eventually live
+The management app is leftover from an earlier time in development. Eventually, the choice was made to change it into our workflows app, since the required specifications for the manager backend were cut back. As such, the management app is an empty directory. 
 
 # Workflows App
 ## Management/Commands
@@ -822,7 +930,7 @@ Workflow's model and view tests are located under the testing file for workflows
 * test_modify_workflows_invalid_action
 All of these tests do what the name says. They can be run by running `pytest workflows/tests/test_workflow.py` or by running all tests using the `pytest` command.
 ## __init__.py
-This file only exists in case a developer would like to run certain code segments when the workflows app is imported. For now, the __init__.py file is empty, but cannot be deleted without causing problems.
+This file only exists in case a developer would like to run certain code segments when the workflows app is imported. For now, the __init__.py file is empty, but cannot be deleted without causing problems. This also makes python see the app as a python package, allowing us to take advantage of Django's modularability. 
 ## admin.py
 Admin.py is empty, but is required for django to properly load the app. It can be used in order to display the database to an admin user on the built-in admin dashboard. This is not currently in use for this release, and was left in in order to ensure compatibility with an older release, that did use it.
 ## apps.py
