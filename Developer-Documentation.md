@@ -241,23 +241,23 @@ urlpatterns = [
 poetry run python makemigrations
 ```
 
-DEV DOCS
-
 # Forms
 ## Management/Commands
-- seed_absence_requests.py
-- seed_travel_authorization.py
-- seed_work_orders.py
+- seed_absence_requests.py 
+- seed_travel_authorization.py 
+- seed_work_orders.py 
 
 ## Migrations
 Holds all a history of changes in the database to allow the developer to see changes made over time, revert to any version of the database, and any new changes made to the database through the model and migrations will be stored in this directory. The migrations will have a number, followed by a few words that may help narrow down what it does and then some will have a number at the end. Any migrations with the same prepended number do not necessarily do the same thing, this is two to developers creating migrations on different branches at the same time. The number gives a general outline of in what order the migrations were created, lowest being the earliest. All migrations in this folder relate to a form available on our product. This includes: 
-- Absence Request
-- Travel Authorization
-- Work Order
-- Job PDFs
+
+- Absence Request 
+- Travel Authorization 
+- Work Order 
+- Job PDFs 
 
 ## Templates
 The Templates directory holds the html pages for all of the form in our application, excluding the login which we do not count as one of our core forms. These htmls are extended from a base html that is in the templates folder of the home directory. Any javascript can be found in the static/js/ directory, and any styling can be found in the static/css/ directory. The basic format of the html pages is as follows below:
+
 ```html
 {% extends "base.html" %}
 
@@ -266,23 +266,396 @@ The Templates directory holds the html pages for all of the form in our applicat
 {% load static %}
 
 {% block content %}
-
+<!-- This is where the bulk of the html goes that will be displayed on the page -->
+{% endblock %}
 ```
 
+Absence Request, Work Order, and Travel Authorization Forms all have the following snippet of code at the top of the block content. This is used for relaying messages back to the user for things like successful form submission, failed formed submission, or any errors that may have occurred otherwise. These messages will be color coded in the general sense, green being good or success, and red being error or failure. The progress bar on these pages, code shown below the endif statement, will progress as the user steps through the different split up steps of the form, filling in green to notify the user they are making progress and showing them how much is left to go.
+
+```html
+{% if messages %}
+    <div class="messages">
+        {% for message in messages %}
+            <div class="{% if message.tags %}{{ message.tags }}{% endif %}">
+                {{ message }}
+            </div>
+        {% endfor %}
+    </div>
+{% endif %}
+
+<div id="progress-bar-container" style="width: 100%; background-color: #e0e0e0; height: 20px;">
+        <div id="progress-bar" style="height: 100%; width: 0%; background-color: green;"></div>
+</div>
+```
+
+### absence_request.html
+This page shows the form for filling out an absence request with multiple steps. 
+
+Form Components:
+Personal Information (Step 1): 
+ - Clock Number: Input field for the employee's clock number. 
+- Full Name: Input field for the employee's full name. 
+- Your Email Address: Input field for the employee's email address. 
+
+Request (Step 2): 
+- Shift: Dropdown menu for selecting the shift. 
+- First Day Absent: Input field for selecting the first day of absence. 
+- Last Day Absent: Input field for selecting the last day of absence. 
+- Hours: Input field for entering the number of hours absent. 
+- Absence Type: Dropdown menu for selecting the type of absence. 
+
+Advisor and Type (Step 3): 
+- Advisor Name: Dropdown menu for selecting the advisor's name. Options are populated dynamically from the server-side data. 
+
+Form Actions: \
+Navigation Buttons: 
+- Next: Proceeds to the next step of the form. 
+- Previous: Goes back to the previous step of the form. 
+Submission Button: 
+- Submit: Submits the form data to the server. 
+
+JavaScript: \
+To move onto the next step, all validations need to pass on the current step. Too submit, all validations must pass throughout the entire form.  
+
+- Step 1: 
+-> Clock number entered must exist in the database \
+-> Full name must be filled out \
+-> Email address must be in valid email format 
+
+- Step 2: 
+-> A shift must be selected from the dropdown \
+-> You must enter a first day absent \
+-> You must enter a last day absent and it must be equal to or after the first date absent 
+
+- Step 3: 
+-> You must select an advisor 
+
+### work_order.html
+This page shows the form for filling out a work order with multiple steps.  
+
+Form Components:
+Personal Information (Step 1): 
+- Work Order #: Input field for the work order number. 
+- Requested By: Input field for the name of the requester. 
+- Shift: Dropdown menu for selecting the shift. 
+- Reply Email: Input field for the email address for replies. 
+- Requested Completion Date: Input field for selecting the requested completion date. 
+
+Request (Step 2): 
+- Department Affected: Dropdown menu for selecting the affected department. 
+- Machine Affected: Dropdown menu for selecting the affected machine.
+- Quality Issue, Safety Issue, Planned, Sensor Issue: Checkboxes for selecting issues. 
+- Type of Work: Dropdown menu for selecting the type of work. 
+- Operation Affected: Dropdown menu for selecting the affected operation. 
+
+Advisor and Type (Step 3):  
+- Describe Problem: Text area for describing the problem. 
+- Root Cause: Text area for specifying the root cause. 
+- Work Requested: Text area for detailing the work requested.
+- Advisor Name: Dropdown menu for selecting the advisor's name. 
+
+Form Actions: 
+Navigation Buttons: 
+- Next: Proceeds to the next step of the form. 
+- Previous: Goes back to the previous step of the form. 
+Submission Button: 
+- Submit: Submits the form data to the server. 
+
+JavaScript: \
+To move onto the next step, all validations need to pass on the current step. Too submit, all validations must pass throughout the  entire form.  
+
+- Step 1: 
+-> Word order number is required \
+-> Requested by must be filled \
+-> Email address must be in valid email format and filled \
+-> Requested date must be filled 
+
+- Step 2: 
+-> At least one check box must be selected 
+
+- Step 3: 
+-> Describe problem must be filled \
+-> Root cause must be filled \
+-> work requested must be filled \
+-> You must select an advisor 
+
+### travel_auth_form.html 
+This page shows the form for filling out a travel authorization form with multiple steps.  
+
+Form Components:  
+Personal Information (Step 1): 
+- Clock Number: Input field for the clock number. 
+- Full Name: Input field for the full name. 
+- Department: Dropdown menu for selecting the department. 
+- Email: Input field for the email address. 
+Travel Details (Step 2): 
+- Destination: Input field for specifying the destination. 
+- Departure Date: Input field for selecting the departure date. 
+- Return Date: Input field for selecting the return date. 
+Additional Details (Step 3): 
+- Use Personal Car: Checkbox for indicating personal car usage. 
+- Use Company Car: Checkbox for indicating company car usage. 
+- Car Rental: Checkbox for indicating car rental usage. 
+- Airfare: Checkbox for indicating airfare usage. 
+- Nights of Lodging: Input field for specifying the number of nights of lodging. 
+- Department Manager: Dropdown menu for selecting the department manager for approval. 
+- Signature: Input field for the signature. 
+
+Form Actions: \
+Navigation Buttons: 
+- Next: Proceeds to the next step of the form. 
+- Previous: Goes back to the previous step of the form. 
+Submission Button: 
+- Submit: Submits the form data to the server. 
+
+JavaScript: 
+- Step 2: 
+-> Clock number must be filled out and match an existing employee number \
+-> Full name must be filled \
+-> Email address must be in valid email format and filled 
+
+- Step 2: 
+-> Destination must be filled \
+-> Departure date must be filled and be before current date \
+-> Return date must be filled and be after or equal to departure 
+
+- Step 3: 
+-> At least one check box must be selected \
+-> Nights of lodging must be filled and be a number \
+-> Department manager must be selected \
+-> Signature is required 
+
 ## Tests
+There are 5 test files, one for each main function of the forms application. These test are written with PyTest and using Request Factories. Many of these tests will need and employee attached because the functions require a user to be logged in. Some will also need hard coded middleware for messages to correctly be tested. There may be a work around or better way to test this, but an example of a test that implements this is below:
+
+```python
+# Create tests
+request = RequestFactory().post(“url for form”, form_data)
+
+# Attatch employee if login is required 
+request.user = Employee.objects.create(user info)
+
+# Proccess middleware to correctly get messages and valid forms
+middleware = SessionMiddleware(lambda x: None)
+middleware.process_request(request)
+MessageMiddleware(lambda x: None).process_request(request)
+
+# Assertions
+```
 
 ## __init__.py
+This file is included to make sure the directory is indicated to be a package by python, allowing for the modular organization that Django excels at.
 
 ## admin.py
+If you desire to interact with the form models through the Django admin interface you can register them in this file. We did not enable this feature.
 
 ## apps.py
+This acts as a configuration file for the forms application. Here we simply set the name to forms and set a default auto field.
 
 ## forms.py
+Here you can define form classes. For our implementation, our forms the user fills out are not of this type, but the PDFs for the job postings do implement the forms functionality built into Django. 
+
+### PDFUploadForm
+This form defines the meta data for when uploading a job posting pdf. It creates 2 fields, being title and pdf_file. This is used when an HR or admin want to upload their own job posting.
+
+### PDFContentForm
+This form is used as a form for the title and content of a form when creating. It sets the title to be a char field with a max length, and the content to be a text area.
+
+The rest of our forms are implemented in the models section.
 
 ## models.py
+The models section of the forms application holds the bulk of our information about the different fillable forms and features surrounding them. The models are turned into migrations, which in turn, create tables in the database for corresponding information to be stored. Below are the fields for each model and where that model is tested, relative to the tests directory inside this application. Many models have a dedicated clean and safe function, these are implemented in order to insure correct enforcing of validation and will raise errors if these validations are not correct.
+
+### AbsenceRequest (test_absence_request.py)
+clock_number: An integer representing the clock number of the employee. \
+start_date: The start date of the absence request. \
+end_date: The end date of the absence request. \
+approval_status: The status of approval for the absence request. Choices: "pending", "approved", "rejected". \
+shift_number: The shift number for which the absence is requested. Choices: "1st", "2nd", "3rd", "4th". \
+hours_gone: The number of hours the employee will be absent. \
+absence_type: The type of absence requested. \
+email_address: The email address of the employee requesting the absence. \
+filled_by: The name of the person who filled out the absence request form. \
+approval: A ForeignKey to the Employee model representing the approver of the absence request. \
+steps: An integer representing the current step in the workflow (default: 0). \
+workflow: A ForeignKey to the Workflow model associated with the absence request. \
+current_step: The current step in the workflow (max length: 20, nullable). 
+
+### TravelAuthorization (test_travel_authorization.py)
+This form is special because it inherits from the forms.Model form. This is another way to do the forms and both are included in order to give multiple paths for future developers to choose. \
+clock_number: An integer representing the clock number of the employee. \
+start_date: The start date of the travel authorization request. \
+end_date: The end date of the travel authorization request. \
+approval_status: The status of approval for the travel authorization request. Choices: "pending", "approved", "rejected". \
+shift_number: The shift number for which the travel authorization is requested. Choices: "1st", "2nd", "3rd", "4th". \
+hours_gone: The number of hours the employee will be traveling. \
+absence_type: The type of travel authorization requested. \
+email_address: The email address of the employee requesting the travel authorization. \
+filled_by: The name of the person who filled out the travel authorization form. \
+name: The name of the employee requesting travel authorization. \
+department: The department of the employee requesting travel authorization. Choices: "hr", "floor_staff". \
+approval: A ForeignKey to the Employee model representing the approver of the travel authorization request. \
+steps: An integer representing the current step in the workflow (default: 0). \
+workflow: A ForeignKey to the Workflow model associated with the travel authorization request. \
+current_step: The current step in the workflow (max length: 20, nullable). 
+
+### WorkOrder (test_work_order.py)
+order_number: An integer representing the order number of the work order. \
+shift_number: The shift number for which the work order is requested. Choices: "1st", "2nd", "3rd", "4th". \
+start_date: The start date of the work order. \
+end_date: The end date of the work order. \
+approval_status: The status of approval for the work order. Choices: "pending", "approved", "rejected". \
+hours_gone: The number of hours required for the work order. \
+absence_type: The type of work order requested. \
+email_address: The email address of the employee requesting the work order. \
+filled_by: The name of the person who filled out the work order form. \
+order_number: An integer representing the order number of the work order. \
+department_affected: The department affected by the work order. \
+full_name: The full name of the employee submitting the work order. \
+machine_affected: The machine affected by the work order. \
+quality_issue: A boolean indicating if there is a quality issue. \
+safety_issue: A boolean indicating if there is a safety issue. \
+planned: A boolean indicating if the work is planned. \
+sensor_issue: A boolean indicating if there is a sensor issue. \
+work_type: The type of work requested. \
+requested_date: The date the work was requested. \
+operation_affected: The operation affected by the work order. \
+approval: A ForeignKey to the Employee model representing the approver of the work order. \
+steps: An integer representing the current step in the workflow (default: 0). \
+workflow: A ForeignKey to the Workflow model associated with the work order. \
+current_step: The current step in the workflow (max length: 20, nullable). \
+AbsentDaysAllowed \
+shiftDay: The date of the shift (unique). \
+allowedAbsent: An integer representing the number of allowed absent days for the shift (default: 0). 
+
+### JobPDFs (test_job_postings.py)
+title: A CharField representing the title of the job posting PDF. \
+pdf_file: A FileField representing the PDF file uploaded for the job posting. \
+date_created: A DateTimeField representing the date and time when the job posting PDF was created (default: timezone.now). \
+__str__: A method that returns the title of the job posting PDF when the object is converted to a string. \
+Meta: A nested class containing metadata options for the model. \
+db_table: Specifies the name of the database table to use for storing instances of this model ("job_posting_pdfs"). 
 
 ## views.py
+### calendar
+Args: the HTTP request object \
+Output: Render of calendar template or a redirect to home \
+Tests: test_absence_requests \
+Explained: This function renders the calendar page. It checks the role of the current user and only allows access to managers, HR personnel, and administrators. If the user's role is one of these, it renders the calendar.html template; otherwise, it redirects the user to the home page. This function ensures that only authorized users can access the calendar page, which may contain sensitive or managerial information.
 
+### home_page
+Args: the HTTP request object \
+Output: Render of home html template \
+Tests: home/tests/test_home \
+Explained: This function renders the home page. It is accessible to authenticated users regardless of their role. Upon accessing the home page, users are presented with relevant information or actions based on their role or recent activities. This function serves as the entry point for users after logging in, providing them with a central hub for navigating the system.
+
+### absence_request
+Args: the HTTP request object \
+Output: Rendered absence_request html template with current user and supervisors \
+Tests: test_absence_request \
+Explained: Renders the absence request page. It retrieves a list of supervisors (employees with the role "manager") and renders the absence_request.html template. The template typically includes a form for submitting absence requests and may display relevant information such as supervisor contacts. By including supervisors, it ensures that users can select an appropriate supervisor when submitting absence requests, facilitating the approval process.
+
+### work_order
+Args: the HTTP request object \
+Output: Rendered work_order.html template with supervisors \
+Tests: test_work_order \
+Explained: Similar to the absence request page, this function renders the work order page. It also retrieves a list of supervisors and renders the work_order.html template. The template likely includes a form for submitting work orders and may display relevant information related to work order management. By including supervisors, it ensures that users can select an appropriate supervisor when submitting work orders, facilitating the approval process.
+
+### requests
+Args: request: the HttpRequest object representing the request made to the server. form: the form type we are querying. \
+Output: HTTP response object with rendered request template and the requests to show. \
+Tests: test_absence_request \
+Explained: Renders the requests page, displaying a list of active absence requests or other types of requests based on the provided form type. It retrieves the form model dynamically based on the form parameter, filters active requests based on the user's role, and renders the requests.html template with the filtered requests. This function allows users with appropriate roles to view and manage active requests efficiently.
+
+### finishedRequests
+Args: request: the HttpRequest object representing the request made to the server. form: the form type we are querying. \
+Output: HTTP response object with rendered request template and the requests to show. \
+Tests: test_absence_request \
+Explained: Renders the finished requests page, displaying a list of approved requests. Similar to the requests function, it dynamically retrieves the form model based on the provided form type, filters approved requests, and renders the filled.html template with the filtered requests. This function provides users with insights into completed or approved requests, facilitating record-keeping and reporting processes.
+
+### update_request_status
+Args: the HTTP request object \
+Output: JSONResponse indicating the status of the update \
+Tests: test_absence_request \
+Explained: Handles the update of request status (e.g., approval or rejection). It expects a JSON payload containing request ID, new status, and form type. After validating the user's role, it updates the request status accordingly and sends notification emails to the requester. This function plays a crucial role in request management, allowing authorized users to efficiently process and track request statuses.
+
+### view_job_postings
+Args: the HTTP request object \
+Output: HTML response with view job posting rendered html template with all job pdfs, search query, and current user. \
+Tests: test_job_posting \
+Explained: Renders the view job postings page, displaying a list of job postings. It supports search functionality and sorting options based on search queries and sort orders. This function retrieves job postings from the database, filters them based on search queries, sorts them according to specified criteria, and renders the view_job_postings.html template with the filtered job postings. It provides users with easy access to available job postings and enhances the user experience by enabling search and sorting capabilities.
+
+### create_job_postings
+Args: the HTTP request object \
+Output: HTML response object that is either a redirect home, redirect to view job postings, or rendered create job posting html template. \
+Tests: test_job_posting \
+Explained: Renders the create_job_postings.html template to create a new job posting. On success, will redirect to view job posting, on failure will stay on form page with the data filed in, and if the user is not a role that can create job postings, will redirect them home.
+
+### upload_pdf
+Args: the HTTP request object \
+Output: HTML response object that is either a redirect home, redirect to view job postings, or rendered create job posting html template. \
+Tests: test_job_posting \
+Explained: Handles the uploading of a pdf file. Renders the create_job_postings.html template to create a new job posting. On success, will redirect to view job posting, on failure will stay on form page with the data filed in, and if the user is not a role that can create job postings, will redirect them home.
+
+### send_notification_email
+Args: subject (str), message (str), recipient_list (list of str) \
+Output: True if the email is sent successfully, False otherwise. \
+Tests: not tested as could not get it to work on local \
+Explained: This function is responsible for sending notification emails. It takes three arguments: subject (the subject of the email), message (the body of the email), and recipient_list (a list of email addresses to send the email to). It attempts to send the email using Django's send_mail function. If successful, it returns True; otherwise, it returns False. This function is crucial for notifying users about various events or updates within the system.
+
+### submit_absence_request
+Args: the HTTP request object \
+Output: HTTP response object \
+Tests: test_absence_request \
+Explained: This function handles the submission of absence requests. When a user submits an absence request form, this function is called to process the request. It extracts the form data from the HTTP request object, validates it, creates a new AbsenceRequest object, and saves it to the database. Additionally, it sends a notification email to the requester confirming the submission and providing details of the request. If the form submission is invalid, it displays appropriate error messages. This function plays a vital role in managing employee absences within the organization.
+
+### submit_work_order
+Args: the HTTP request object \
+Output: HTTP response object \
+Tests: test_work_order \
+Explained: Similar to submit_absence_request, this function processes the submission of work orders. It extracts the form data, validates it, creates a new WorkOrder object, and saves it to the database. Additionally, it sends a notification email to the requester confirming the submission and providing details of the work order. Like the absence request submission, it handles invalid form submissions by displaying error messages. This function facilitates the efficient management of work orders within the organization.
+
+### allowed_absent_data
+Args: the HTTP request object \
+Output: JsonResponse containing the data of all AbsentDaysAllowed objects \
+Tests: test_absent_data \
+Explained: This function retrieves data about allowed absent days. It queries the database for all AbsentDaysAllowed objects and returns the data as a JSON response. This data is often used in the frontend to display information about allowed absent days for different shift days. It provides transparency regarding the organization's policies on employee absences.
+
+### days_requested_data
+Args: the HTTP request object \
+Output: JsonResponse containing all the requested dates \
+Tests: test_requests\
+Explained: This function retrieves data about requested absence dates. It queries the database for all absence requests that have not been rejected and compiles a list of requested dates. This data is useful for various purposes such as generating reports or analyzing absence trends within the organization.
+
+### update_allowed_absent
+Args: the HTTP request object \
+Output: JsonResponse indicating the status of the update \
+Tests: test_requests\
+Explained: This function handles updates to the allowed number of absent days for specific shift days. It receives the update data in JSON format via a POST request, validates the user's permissions, and updates or creates the corresponding AbsentDaysAllowed object in the database. It returns a JSON response indicating the status of the update, which helps in providing feedback to the user.
+
+### create_pdf_from_content
+Args: the HTTP request object \
+Output: HttpResponseRedirect object to redirect to the view_job_postings page \
+Tests: test_job_postings\
+Explained: This function generates a PDF file from the content provided in a form. It receives the form data via a POST request, creates a PDF document using ReportLab, saves it to the database, and redirects the user to the appropriate page. This functionality is particularly useful for generating printable documents such as job postings or travel authorization forms.
+
+### search_requests
+Args: the HTTP request object  \
+Output: JsonResponse object with the list of absence requests matching the clock number  \
+Tests: test_requests \
+Explained: This function allows users to search for absence requests by clock number. It retrieves the requested data from the database based on the provided clock number and returns it as a JSON response. This feature enhances accessibility and allows users to quickly retrieve information about specific absence requests.
+
+### travel_auth_form
+Args: the HTTP request object  \
+Output: HttpResponse object with the rendered HTML content  \
+Tests: test_travel_auth \
+Explained: This function renders the travel authorization form and handles its submission. It validates the form data, saves it to the database, sends a notification email to the requester, and redirects the user to the home page. This feature streamlines the process of requesting travel authorization within the organization.
+
+### check_clock_number
+Args: the HTTP request object \
+Output: JsonResponse indicating if the specified clock number exists in the Employee database \
+Tests: test_travel_auth \
+Explained: This function checks whether a specified clock number exists in the Employee database. It receives the clock number via a GET request, performs the database query, and returns a JSON response indicating the existence of the clock number. This functionality is often used to validate input data and ensure data integrity within the system.
 
 # Home App
 A place where the documentation for the home app will eventually live
