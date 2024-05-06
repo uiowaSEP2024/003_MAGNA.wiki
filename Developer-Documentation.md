@@ -475,8 +475,36 @@ class Workflow(models.Model):
     form_name = models.CharField(max_length=20, blank=False, null=False)
     created_at = models.DateTimeField(auto_now_add=True, null=True)
 ```
-It inherits from Django's base model class, and has 3 fields. Steps, which is a JSON field, which is expected to be a list by default. This is a list of all the steps that the workflow currently has. This field cannot be blank or null.\
-Form_name is the name of the form, which is a string that is the name of the form the workflow is tied to, with the first letter capitalized and a space between any words. It has a max length of 20 characters. This field cannot be blank or null.\ 
-Lastly, there is created at, which is the time the form was created at. This is used by forms to check what the most recent saved workflow is, and so that we can keep a form on that workflow. The auto_add_now tag means it is added on workflow creation, and can be null. This can be null in case, for whatever reason, we cannot grab the date.
+It inherits from Django's base model class, and has 3 fields. Steps, which is a JSON field, which is expected to be a list by default. This is a list of all the steps that the workflow currently has. This field cannot be blank or null. Form_name is the name of the form, which is a string that is the name of the form the workflow is tied to, with the first letter capitalized and a space between any words. It has a max length of 20 characters. This field cannot be blank or null. Lastly, there is created at, which is the time the form was created at. This is used by forms to check what the most recent saved workflow is, and so that we can keep a form on that workflow. The auto_add_now tag means it is added on workflow creation, and can be null. This can be null in case, for whatever reason, we cannot grab the date.
 
 ## views.py
+There are 3 views in views.py. These are:
+* index
+* modify_workflows
+* save_changes
+
+### index
+#### Input:
+Index takes in a get request. 
+#### Output:
+Index either returns the render request for the manager dashboard, along with the current user, or redirects you to home. The view redirects you to home if you attempt to navigate to the page as a kiosk, and all other roles will be shown the page.
+#### Logic:
+We just check if the current user's role matches either a manager, hr, or admin role. We do this by using the current_user.role. If it doesn't match any of these, we redirect
+### modify_workflows
+#### Input:
+The request from the browser, as well as the name of the form. This is from the url arguments, outlined in the urls.py file.
+#### Output:
+There are 3 options. When an action button is pressed by the user, it returns a redirect to itself. If there's been no modifications made, then it returns a request with forms, workflows.step, and the index of each step. This is what the html file reads in the for loop with 3 variables. Otherwise, if the current user does not match an admin, we return a redirect to the home page.
+#### Logic:
+Firstly, we filter the workflows with the form name and the created at date, in order to get the most recent version of that workflow. Then, we check if it's a post request. If it is, we wait to see if any of the action buttons were pressed (add, remove, or submit). In the case of add or remove, we split on the name of the action along an underscore, which gets us the index of the action. We then take that, insert the new step, and save it, before outputting a message to the user that we have added a step.\
+Removal works in the same way, except rather than adding a step, we pop one out, and give it to the user.\
+If we get the save_changes action, it means the big "Save Changes" button on the html has been pressed. If that is the case, we get all of the items in the dropdown menu, match them to the updated steps, and save the workflow. Then, we output a success message.
+Finally, if it is a get request, we zip all of the information we have on the form into one list. These are forms, the step of each index on the workflow, and the index of each step. Then, we pass that with the form name to the html to display it to the user.
+### save_changes
+**NOTE: Due to some modification to the workflows editing form, we now save this directly when we press save changes. This means this view is no longer used. However, it was decided to leave it in as we felt it would be useful if a developer wanted to do anything more complicated with the modify_workflows function. There are also tests for it, to ensure it still would work with minimum modification**
+#### Input:
+Input takes the html request from the browser, as well as the form name.
+#### Output:
+Either a redirect to the management page if you save changes, or a redirect to the home page if you are not supposed to be there.
+#### Logic:
+This function was meant to be used to only save if, for a specific key, when you hit the save button, it was different than the information already in the model. If the steps have been changed, then we save it. This implementation would need to be modified significantly to work with the current iteration of modify_workflows.
