@@ -11,24 +11,7 @@ Welcome to the MAGNA Django Project Wiki. This repository documents the web appl
   - [Requests Page](#requests-page)
 - [Styling Guide](#styling-guide)
 
-## Project Structure
 
-Our project follows the standard Django project structure:
-
-```
-magna/
-├── __init__.py
-├── asgi.py
-├── settings.py
-├── urls.py
-├── wsgi.py
-├── static/
-├── templates/
-└── manage.py
-```
-
-- `static/`: Contains CSS, JS, and other static files.
-- `templates/`: Contains HTML files for the web pages.
 
 ## Start Up
 Clone the project
