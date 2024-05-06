@@ -658,7 +658,31 @@ Tests: test_travel_auth \
 Explained: This function checks whether a specified clock number exists in the Employee database. It receives the clock number via a GET request, performs the database query, and returns a JSON response indicating the existence of the clock number. This functionality is often used to validate input data and ensure data integrity within the system.
 
 # Home App
-A place where the documentation for the home app will eventually live
+The home app gives a strong base camp for the user when interacting with our application, and connect many of the pieces together. It is fairly bare bones as far as logic goes as its main focus is connecting the dots with a good user experience. 
+## Management/Commands
+n/a
+
+## Migrations
+There is only the initial migration for the application, no models or forms were implemented in this section so the migration directory is bare.
+
+## Templates
+There are two templates in this directory, however only one really pertains to the application itself. We will start with that one first. 
+### home.html
+This template lays out many of our features into different clickable cards on a page. The cards are dynamic and may change depending on different user roles. You can easily hide cards from users using the following example:
+``` html
+{% if current_user.role == "manager" %}
+
+{% endif %}
+```
+This if statement will only be entered if the users role is a manager, and these can be connected with or if multiple roles have the same permissions.
+### base.html
+This html is special as it is what all of the other html templates extend from. This html was included to enforce conformity within the top bar of the application and a footer can be added if desired. The base will accept a block title as well as block content. The title is in the head and will change the name of the tab, the content is the main information that will go on that page. The main feature of the page is a nav bar. If the user is not logged in, the nav bar will not function and most actions will be hidden. However, when a user is logged in there are multiple functions of this bar. To start, the logo acts as a button to redirect back to the home page if a user ever quickly wants to get back. When on any form, you may also navigate to any of the other cards by using links in the nav bar. Finally, a log out button will be presented in the top right corner which is how users will log out of the system.
+
+## Tests
+As the logic for the home application is quite light, the tests are as well, we mainly just need to ensure we can render the home html page correctly, most testing for the UI will be done through our cucumber tests. 
+
+## Views
+Login is required for the only view function in this application. When rendering the home page template, the logic will also pass along the current user in order to allow for easy checking of role. 
 
 # Login App
 ## Management/Commands
@@ -823,10 +847,6 @@ Here, we use Django's built-in AuthenticationForm to handle the logging in of us
 #### Outputs: A redirect home if the user is not using a post request, or otherwise a render request of the onboarding form.
 #### Logic:
 From the post request, we pull out all of the required fields, such as username, name, email, role, clock_number, and the password. If we have all of these fields, then we create a new employee user. If we don't, we show the user and error, and return the form so they can try again.
-
-
-# Management App
-The management app is leftover from an earlier time in development. Eventually, the choice was made to change it into our workflows app, since the required specifications for the manager backend were cut back. As such, the management app is an empty directory. 
 
 # Workflows App
 ## Management/Commands
