@@ -1,3 +1,13 @@
+# Meeting Date: May 6, 2024
+
+**Attendees:**
+* Charles Wilmot
+* Trey Eckenrod
+
+**Notes:**
+Final meeting. Trey and I finished up adding the documents to the code base, finalizing the wikis (developer documentation, user documentation, retrospectives, etc.), and preparing it to be sent to Magna.
+
+
 # Meeting Date: May 3, 2024
 
 **Attendees:**
