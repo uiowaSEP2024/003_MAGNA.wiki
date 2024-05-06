@@ -1,5 +1,38 @@
 # Dev Doc
 
+## Project Structure
+
+Our project follows the standard Django project structure:
+```
+example/
+├── management/commands/
+├── migrations/
+├── templates/
+├── tests/
+├── __init__.py
+├── admin.py
+├── apps.py
+├── forms.py
+├── models.py
+└── views.py
+```
+
+Our main application directory is the only one that differs by convention. It is used as configuration for the overall Django project.
+```
+magna/
+├── __init__.py
+├── asgi.py
+├── settings.py
+├── urls.py
+├── wsgi.py
+├── static/
+├── templates/
+└── manage.py
+```
+
+- `static/`: Contains CSS, JS, and other static files.
+- `templates/`: Contains HTML files for the web pages.
+
 ## Current commands
 Several commands are implemented in order to aid in setting up a solid development environment. They are as follows:
 
