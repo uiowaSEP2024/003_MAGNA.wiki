@@ -32,7 +32,7 @@ Welcome to the Magna Kiosk App user guide. This guide is designed to help you na
 - Cookies enabled
 
 ### How to Access the App:
-- Visit [https://magna-29c5536cf7f9.herokuapp.com/]
+- Visit [https://magna-29c5536cf7f9.herokuapp.com/](https://magna-29c5536cf7f9.herokuapp.com/)
 
 ### Initial Setup:
 - First-time users will need to be onboarded by Human Resources
