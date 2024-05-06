@@ -2,17 +2,6 @@
 
 Welcome to the MAGNA Django Project Wiki. This repository documents the web application's setup, page structures, navigation, and styling guidelines. Our application is built using Django, a high-level Python web framework that encourages rapid development and clean, pragmatic design.
 
-## Table of Contents
-
-- [Project Structure](#project-structure)
-- [Page Descriptions](#page-descriptions)
-  - [Login Page](#login-page)
-  - [Home Page](#home-page)
-  - [Requests Page](#requests-page)
-- [Styling Guide](#styling-guide)
-
-
-
 ## Start Up
 Clone the project
 ```
@@ -31,21 +20,3 @@ Run Django server
 ``` terminal
 poetry run python manage.py runserver
 ```
-
-## Page Descriptions
-
-### Login Page
-
-The login page (`login.html`) features a simple form for user authentication. It includes fields for username and password and a submit button.
-
-### Home Page
-
-The home page (`home.html`) is the landing page after login, providing navigation to various sections of the application like "Time Off," "Job Openings," and "HR Safety and Well Being."
-
-### Requests Page
-
-The requests page (`requests.html`) displays a list of user requests with a status indicator. It includes tabs for sorting between "New Request," "Current Requests," and "Statistics."
-
-## Styling Guide
-
-Styling is consistent across all pages, utilizing a red, black, and white/gray color scheme. We use CSS Grid for layout and flexbox for navigation styling. Each page must maintain visual consistency with the home page design.
